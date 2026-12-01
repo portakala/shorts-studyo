@@ -24,7 +24,7 @@ Her zamanlanmış çalışma **bir** bölüm üretir ve yükler. Kanal: "Mustafa
 7. **Render.** `EP=... node engine/render.mjs video /tmp/video.mp4 30 0 <süre>` (~0,4 sn/kare, 75 sn ≈ 15 dk; arka planda çalıştır ve bekle). `python3 tools/captions.py episodes/NNN-slug`. Birleştir:
    `ffmpeg -i /tmp/video.mp4 -i EP/mix.wav -map 0:v:0 -map 1:a:0 -vf "ass=EP/captions.ass" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart /tmp/final.mp4`
    Son kontrol: `ffmpeg -i /tmp/final.mp4 -vf "fps=1/3,scale=200:-1,tile=8x3" -frames:v 1 qa.jpg` ve bak. Dosya < 100 MB olmalı.
-8. **Barındır.** `bash tools/publish.sh NNN-slug /tmp/final.mp4` → GitHub release'e yükler ve herkese açık indirme URL'sini yazar.
+8. **Barındır.** `bash tools/publish.sh NNN-slug /tmp/final.mp4` → videoyu tek dosyalık `video/NNN-slug` dalına iter ve herkese açık raw URL yazar. YouTube yüklemesi başarılı olunca `bash tools/publish.sh --cleanup NNN-slug` ile dalı sil.
 9. **YouTube'a yükle.** Windsor `execute_action`: connector `youtube`, account `143398`, action `upload_video`, params: `video_url`, `title` (≤100 karakter, merak uyandıran Türkçe başlık + ` #shorts`), `description` (2-3 cümle özet + kaynaklar + hashtagler), `tags`, `category_id` "27" (Eğitim), `made_for_kids` false, `privacy_status` "public".
 10. **Kayıt.** `TOPICS.md`'de konuyu "yapıldı" + video URL'si olarak işaretle, `episodes/NNN-slug/` (SCRIPT.md, words.json, scene.js, audio.py, captions.ass; mp4/wav HARİÇ) commit + push.
 
