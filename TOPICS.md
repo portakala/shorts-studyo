@@ -2,7 +2,7 @@
 
 Durum: [x] yapıldı (link) · [ ] yapılmadı. Sırayla git; her konu fiziksel bir sebep-sonuç zinciri olsun.
 
-- [x] 001 Suyu içilir yapmak (çökeltme, kum-kömür filtresi, taşla kaynatma)
+- [x] 001 Suyu içilir yapmak (çökeltme, kum-kömür filtresi, taşla kaynatma) — https://www.youtube.com/watch?v=XSoEik3zFes
 - [ ] 002 Sürtünmeyle ilk ateşi yakmak (el matkabı, yay matkabı, kav, köz)
 - [ ] 003 Yağmurdan korunan barınak (eğim, yaprak katmanları, drenaj kanalı)
 - [ ] 004 Çakmaktaşından keskin bıçak yapmak (konkoidal kırılma, yonga açısı)
