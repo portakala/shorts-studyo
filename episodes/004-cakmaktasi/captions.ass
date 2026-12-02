@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,4,8,90,90,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.39,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Elinde taze bir
+Dialogue: 0,0:00:01.39,0:00:02.31,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}av var
+Dialogue: 0,0:00:02.31,0:00:03.69,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ama derisini kesecek
+Dialogue: 0,0:00:03.69,0:00:04.66,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}tek bir keskin
+Dialogue: 0,0:00:04.66,0:00:05.77,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}şeyin yok
+Dialogue: 0,0:00:05.77,0:00:06.68,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bir dere taşını
+Dialogue: 0,0:00:06.68,0:00:08.12,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kayaya çarparsın
+Dialogue: 0,0:00:08.12,0:00:09.44,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Taş ufalanır
+Dialogue: 0,0:00:09.44,0:00:10.38,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kırıkları kör ve
+Dialogue: 0,0:00:10.38,0:00:11.61,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}pürüzlüdür
+Dialogue: 0,0:00:11.61,0:00:12.79,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Sonra dere yatağında
+Dialogue: 0,0:00:12.79,0:00:13.58,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}camsı
+Dialogue: 0,0:00:13.58,0:00:14.51,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}parlak bir taş
+Dialogue: 0,0:00:14.51,0:00:15.17,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bulursun:
+Dialogue: 0,0:00:15.17,0:00:16.57,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}çakmaktaşı
+Dialogue: 0,0:00:16.57,0:00:17.59,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Onun içinde damar
+Dialogue: 0,0:00:17.59,0:00:18.62,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yoktur
+Dialogue: 0,0:00:18.62,0:00:19.43,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bu yüzden cam
+Dialogue: 0,0:00:19.43,0:00:19.90,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}gibi
+Dialogue: 0,0:00:19.90,0:00:21.29,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}istiridye kabuğu biçiminde
+Dialogue: 0,0:00:21.29,0:00:22.20,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kırılır
+Dialogue: 0,0:00:22.20,0:00:23.56,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bir çekiç taşıyla
+Dialogue: 0,0:00:23.56,0:00:25.20,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}tam ortasına vurursun
+Dialogue: 0,0:00:25.20,0:00:26.80,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ama yonga kopmaz
+Dialogue: 0,0:00:26.80,0:00:27.89,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yalnızca küçük bir
+Dialogue: 0,0:00:27.89,0:00:29.75,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}çatlak halkası kalır
+Dialogue: 0,0:00:29.75,0:00:31.07,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Çünkü yonganın kopması
+Dialogue: 0,0:00:31.07,0:00:31.70,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}için
+Dialogue: 0,0:00:31.70,0:00:33.16,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}vurduğun kenarın açısı
+Dialogue: 0,0:00:33.16,0:00:34.42,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}doksan dereceden dar
+Dialogue: 0,0:00:34.42,0:00:35.28,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}olmalı
+Dialogue: 0,0:00:35.28,0:00:36.13,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bu kez kenara
+Dialogue: 0,0:00:36.13,0:00:36.64,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yakın
+Dialogue: 0,0:00:36.64,0:00:38.22,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}dışa doğru vurursun
+Dialogue: 0,0:00:38.22,0:00:39.33,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Darbe bir koni
+Dialogue: 0,0:00:39.33,0:00:40.13,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}gibi yayılır ve
+Dialogue: 0,0:00:40.13,0:00:40.85,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ince
+Dialogue: 0,0:00:40.85,0:00:41.83,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kıvrık bir yonga
+Dialogue: 0,0:00:41.83,0:00:42.70,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kopar
+Dialogue: 0,0:00:42.70,0:00:43.71,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kenarı öyle incedir
+Dialogue: 0,0:00:43.71,0:00:44.30,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ki
+Dialogue: 0,0:00:44.30,0:00:45.40,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}deriyi tek çekişte
+Dialogue: 0,0:00:45.40,0:00:46.11,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yarar
+Dialogue: 0,0:00:46.11,0:00:47.53,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ama kemiğe değince
+Dialogue: 0,0:00:47.53,0:00:48.39,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}o ince kenar
+Dialogue: 0,0:00:48.39,0:00:49.49,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}çentiklenir
+Dialogue: 0,0:00:49.49,0:00:50.21,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Sen de kenarı
+Dialogue: 0,0:00:50.21,0:00:50.97,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}küçük
+Dialogue: 0,0:00:50.97,0:00:53.06,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}sık darbelerle düzeltirsin
+Dialogue: 0,0:00:53.06,0:00:54.80,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kenar biraz kalınlaşır
+Dialogue: 0,0:00:54.80,0:00:56.51,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ama sağlamlaşır
+Dialogue: 0,0:00:56.51,0:00:57.47,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kenya'da
+Dialogue: 0,0:00:57.47,0:00:58.66,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Turkana Gölü yakınında
+Dialogue: 0,0:00:58.66,0:01:00.33,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bulunan taş aletler
+Dialogue: 0,0:01:00.33,0:01:01.24,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}üç milyon üç
+Dialogue: 0,0:01:01.24,0:01:02.36,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yüz bin yıllık
+Dialogue: 0,0:01:02.36,0:01:03.88,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Yani bizim türümüzden
+Dialogue: 0,0:01:03.88,0:01:04.83,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bile eski
+Dialogue: 0,0:01:04.83,0:01:05.89,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Sen ise yeni
+Dialogue: 0,0:01:05.89,0:01:07.20,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bıçağını avın derisine
+Dialogue: 0,0:01:07.20,0:01:08.30,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}dayarsın
+Dialogue: 0,0:01:08.30,0:01:09.21,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bu kez
+Dialogue: 0,0:01:09.21,0:01:11.07,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}keskin olan sensin
