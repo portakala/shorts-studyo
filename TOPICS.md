@@ -5,7 +5,7 @@ Durum: [x] yapıldı (link) · [ ] yapılmadı. Sırayla git; her konu fiziksel 
 - [x] 001 Suyu içilir yapmak (çökeltme, kum-kömür filtresi, taşla kaynatma) — https://www.youtube.com/watch?v=XSoEik3zFes
 - [x] 002 Sürtünmeyle ilk ateşi yakmak (el matkabı, yay matkabı, kav, köz) — https://www.youtube.com/watch?v=AbhayEhYKfA
 - [x] 003 Yağmurdan korunan barınak (eğim, yaprak katmanları, drenaj kanalı) — https://www.youtube.com/watch?v=_Xu55ajHSgo
-- [ ] 004 Çakmaktaşından keskin bıçak yapmak (konkoidal kırılma, yonga açısı)
+- [x] 004 Çakmaktaşından keskin bıçak yapmak (konkoidal kırılma, yonga açısı) — https://www.youtube.com/watch?v=gxj4bxHjGqM
 - [ ] 005 Eti bozulmadan saklamak (kurutma, tütsüleme, tuz)
 - [ ] 006 Yırtıcılardan korunmak için gece kampı (ateş, çit, yükseklik)
 - [ ] 007 Mızrak ve atlatl ile avlanmak (kaldıraç, menzil)
