@@ -306,7 +306,7 @@ function buildShots() {
     [T.kozB, T.ve, V(bx + 0.25, 0.4, bz + 1.15), V(bx + 0.15, 0.05, bz + 0.25), V(bx + 0.2, 0.32, bz + 0.95), V(bx + 0.15, 0.05, bz + 0.3), 42, 'dusk'],
     [T.ve, T.bin, V(1.0, 1.1, 4.3), V(0.35, 0.6, 1.1), V(0.9, 1.0, 3.9), V(0.35, 0.58, 1.15), 42, 'dusk'],
     [T.bin, T.son, V(OX, 1.4, 5.0), V(OX, 1.1, 0.5), V(OX, 1.3, 4.2), V(OX, 1.15, 0.5), 42, 'ice'],
-    [T.son, DUR, V(0.3, 1.0, 3.7), V(0.1, 0.55, 1.0), V(0.6, 1.6, 5.8), V(0.15, 0.6, 1.0), 42, 'night'],
+    [T.son, DUR, V(0.4, 1.15, 4.6), V(0.0, 0.6, 1.0), V(0.6, 1.6, 5.8), V(0.15, 0.6, 1.0), 42, 'night'],
   ];
 }
 function shotAt(t) { for (let i = 0; i < SHOTS.length; i++) if (t < SHOTS[i][1] || i === SHOTS.length - 1) return [i, SHOTS[i]]; }
