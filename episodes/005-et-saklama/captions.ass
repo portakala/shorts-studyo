@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,4,8,90,90,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.82,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Koca bir geyik
+Dialogue: 0,0:00:00.82,0:00:01.50,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}avladın
+Dialogue: 0,0:00:01.50,0:00:02.23,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ama bu kadar
+Dialogue: 0,0:00:02.23,0:00:03.39,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}etin hepsini birkaç
+Dialogue: 0,0:00:03.39,0:00:04.56,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}günde yiyemezsin
+Dialogue: 0,0:00:04.56,0:00:05.65,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}sıcakta et çabucak
+Dialogue: 0,0:00:05.65,0:00:06.35,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kokar
+Dialogue: 0,0:00:06.35,0:00:07.49,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Çünkü etin içinde
+Dialogue: 0,0:00:07.49,0:00:08.35,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}su var
+Dialogue: 0,0:00:08.35,0:00:09.61,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bakteriler o suda
+Dialogue: 0,0:00:09.61,0:00:11.19,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}beslenir ve çoğalır
+Dialogue: 0,0:00:11.19,0:00:12.31,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Eti bütün hâlde
+Dialogue: 0,0:00:12.31,0:00:13.79,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}güneşe asarsın
+Dialogue: 0,0:00:13.79,0:00:14.91,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Dışı kurur ama
+Dialogue: 0,0:00:14.91,0:00:16.13,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}içi nemli kalır
+Dialogue: 0,0:00:16.13,0:00:17.46,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}et içten çürür
+Dialogue: 0,0:00:17.46,0:00:18.38,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bu kez eti
+Dialogue: 0,0:00:18.38,0:00:20.20,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ince şeritlere kesersin
+Dialogue: 0,0:00:20.20,0:00:21.06,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Yüzey büyür
+Dialogue: 0,0:00:21.06,0:00:22.61,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}su hızla buharlaşır
+Dialogue: 0,0:00:22.61,0:00:23.58,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ama bu sefer
+Dialogue: 0,0:00:23.58,0:00:24.97,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}sinekler gelir ve
+Dialogue: 0,0:00:24.97,0:00:26.01,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}etin üstüne yumurta
+Dialogue: 0,0:00:26.01,0:00:27.02,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bırakır
+Dialogue: 0,0:00:27.02,0:00:28.12,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Şeritleri dumanlı bir
+Dialogue: 0,0:00:28.12,0:00:29.86,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ateşin üstüne asarsın
+Dialogue: 0,0:00:29.86,0:00:31.35,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Duman sinekleri kovar
+Dialogue: 0,0:00:31.35,0:00:32.05,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ve eti daha
+Dialogue: 0,0:00:32.05,0:00:33.05,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}da kurutur
+Dialogue: 0,0:00:33.05,0:00:34.67,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Dumandaki fenoller etin
+Dialogue: 0,0:00:34.67,0:00:35.95,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yüzeyini kaplar ve
+Dialogue: 0,0:00:35.95,0:00:37.48,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}mikropları yavaşlatır
+Dialogue: 0,0:00:37.48,0:00:38.53,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Tuz bulursan
+Dialogue: 0,0:00:38.53,0:00:39.01,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}o da işe
+Dialogue: 0,0:00:39.01,0:00:39.76,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yarar
+Dialogue: 0,0:00:39.76,0:00:40.33,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Tuz
+Dialogue: 0,0:00:40.33,0:00:41.45,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ozmozla suyu etin
+Dialogue: 0,0:00:41.45,0:00:43.05,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}içinden dışarı çeker
+Dialogue: 0,0:00:43.05,0:00:44.74,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Su azalınca bakteriler
+Dialogue: 0,0:00:44.74,0:00:45.67,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}susuz kalır ve
+Dialogue: 0,0:00:45.67,0:00:47.07,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}artık çoğalamaz
+Dialogue: 0,0:00:47.07,0:00:48.30,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kuzey Amerika yerlileri
+Dialogue: 0,0:00:48.30,0:00:50.09,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kurutulmuş eti dövüp
+Dialogue: 0,0:00:50.09,0:00:51.90,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}erimiş yağla karıştırdı:
+Dialogue: 0,0:00:51.90,0:00:53.00,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}pemmikan
+Dialogue: 0,0:00:53.00,0:00:54.65,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Doğru saklanınca yıllarca
+Dialogue: 0,0:00:54.65,0:00:55.87,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}dayanabiliyordu
+Dialogue: 0,0:00:55.87,0:00:57.18,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Artık avın birkaç
+Dialogue: 0,0:00:57.18,0:00:58.07,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}günlük değil
+Dialogue: 0,0:00:58.07,0:00:59.29,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bütün kışlık
+Dialogue: 0,0:00:59.29,0:01:00.49,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bir sonraki geyiği
+Dialogue: 0,0:01:00.49,0:01:01.65,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}açlıktan değil
+Dialogue: 0,0:01:01.65,0:01:03.55,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}istediğin için avlarsın
