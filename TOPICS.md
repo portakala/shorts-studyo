@@ -6,7 +6,7 @@ Durum: [x] yapıldı (link) · [ ] yapılmadı. Sırayla git; her konu fiziksel 
 - [x] 002 Sürtünmeyle ilk ateşi yakmak (el matkabı, yay matkabı, kav, köz) — https://www.youtube.com/watch?v=AbhayEhYKfA
 - [x] 003 Yağmurdan korunan barınak (eğim, yaprak katmanları, drenaj kanalı) — https://www.youtube.com/watch?v=_Xu55ajHSgo
 - [x] 004 Çakmaktaşından keskin bıçak yapmak (konkoidal kırılma, yonga açısı) — https://www.youtube.com/watch?v=gxj4bxHjGqM
-- [ ] 005 Eti bozulmadan saklamak (kurutma, tütsüleme, tuz)
+- [x] 005 Eti bozulmadan saklamak (kurutma, tütsüleme, tuz) — https://www.youtube.com/watch?v=mapGP2zAnKk
 - [ ] 006 Yırtıcılardan korunmak için gece kampı (ateş, çit, yükseklik)
 - [ ] 007 Mızrak ve atlatl ile avlanmak (kaldıraç, menzil)
 - [ ] 008 Soğuktan korunmak: deri giysi ve tabaklama
