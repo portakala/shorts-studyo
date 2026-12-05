@@ -8,7 +8,7 @@ Durum: [x] yapıldı (link) · [ ] yapılmadı. Sırayla git; her konu fiziksel 
 - [x] 004 Çakmaktaşından keskin bıçak yapmak (konkoidal kırılma, yonga açısı) — https://www.youtube.com/watch?v=gxj4bxHjGqM
 - [x] 005 Eti bozulmadan saklamak (kurutma, tütsüleme, tuz) — https://www.youtube.com/watch?v=mapGP2zAnKk
 - [x] 006 Yırtıcılardan korunmak için gece kampı (ateş, çit, yükseklik) — https://www.youtube.com/watch?v=HoiXU3YpQ8o
-- [ ] 007 Mızrak ve atlatl ile avlanmak (kaldıraç, menzil)
+- [x] 007 Mızrak ve atlatl ile avlanmak (kaldıraç, menzil) — https://www.youtube.com/watch?v=0ej7fV6YjDA
 - [ ] 008 Soğuktan korunmak: deri giysi ve tabaklama
 - [ ] 009 İlk çömleği pişirmek (kil, temper, çatlama, çukur fırın)
 - [ ] 010 Nehri geçmek: sal ve kütük kano
