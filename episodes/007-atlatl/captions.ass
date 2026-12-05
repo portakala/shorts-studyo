@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,4,8,90,90,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.96,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bir atı avlamak
+Dialogue: 0,0:00:00.96,0:00:01.76,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}için ona ne
+Dialogue: 0,0:00:01.76,0:00:03.66,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kadar yaklaşman gerekir?
+Dialogue: 0,0:00:03.66,0:00:04.62,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Elinde sivri bir
+Dialogue: 0,0:00:04.62,0:00:05.76,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}sopa var
+Dialogue: 0,0:00:05.76,0:00:06.71,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Saplamak için o
+Dialogue: 0,0:00:06.71,0:00:08.13,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kadar yaklaşırsın ki
+Dialogue: 0,0:00:08.13,0:00:09.17,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}tek bir tekme
+Dialogue: 0,0:00:09.17,0:00:10.75,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}seni yere serer
+Dialogue: 0,0:00:10.75,0:00:11.80,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Almanya'da
+Dialogue: 0,0:00:11.80,0:00:13.80,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Schöningen'de yaklaşık iki
+Dialogue: 0,0:00:13.80,0:00:14.62,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yüz bin yıllık
+Dialogue: 0,0:00:14.62,0:00:16.43,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}tahta mızraklar bulundu
+Dialogue: 0,0:00:16.43,0:00:18.12,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Yanlarında da onlarca
+Dialogue: 0,0:00:18.12,0:00:19.71,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}atın kemikleri vardı
+Dialogue: 0,0:00:19.71,0:00:21.42,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Uzaktan atmayı denersin
+Dialogue: 0,0:00:21.42,0:00:22.74,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ama kolun kısa
+Dialogue: 0,0:00:22.74,0:00:24.01,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}mızrak yavaş gider
+Dialogue: 0,0:00:24.01,0:00:25.16,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}at kaçar
+Dialogue: 0,0:00:25.16,0:00:25.90,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Çözüm
+Dialogue: 0,0:00:25.90,0:00:27.48,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kolunu uzatmak
+Dialogue: 0,0:00:27.48,0:00:28.59,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ucunda kanca olan
+Dialogue: 0,0:00:28.59,0:00:29.98,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bir sopa yaparsın:
+Dialogue: 0,0:00:29.98,0:00:31.03,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}atlatl
+Dialogue: 0,0:00:31.03,0:00:32.61,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Mızrağın arkası bu
+Dialogue: 0,0:00:32.61,0:00:33.91,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kancaya oturur
+Dialogue: 0,0:00:33.91,0:00:35.50,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Savurduğunda atlatl
+Dialogue: 0,0:00:35.50,0:00:36.74,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}koluna eklenmiş yeni
+Dialogue: 0,0:00:36.74,0:00:37.48,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bir eklem gibi
+Dialogue: 0,0:00:37.48,0:00:38.48,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}çalışır
+Dialogue: 0,0:00:38.48,0:00:39.61,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Mızrağın arkası daha
+Dialogue: 0,0:00:39.61,0:00:40.36,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}uzun bir yay
+Dialogue: 0,0:00:40.36,0:00:41.06,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}çizer
+Dialogue: 0,0:00:41.06,0:00:42.69,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}daha hızlı fırlar
+Dialogue: 0,0:00:42.69,0:00:44.23,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bir deneyde acemi
+Dialogue: 0,0:00:44.23,0:00:45.80,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}atıcıların mızrakları
+Dialogue: 0,0:00:45.80,0:00:47.48,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}atlatlla ortalama yüzde
+Dialogue: 0,0:00:47.48,0:00:48.69,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}altmış beş daha
+Dialogue: 0,0:00:48.69,0:00:49.79,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}hızlı uçtu
+Dialogue: 0,0:00:50.14,0:00:52.30,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kadınlarla erkekler arasındaki
+Dialogue: 0,0:00:52.30,0:00:53.17,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}hız farkı da
+Dialogue: 0,0:00:53.17,0:00:54.77,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}neredeyse kapandı
+Dialogue: 0,0:00:54.77,0:00:56.10,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Fransa'da ren geyiği
+Dialogue: 0,0:00:56.10,0:00:57.63,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}boynuzundan yapılmış
+Dialogue: 0,0:00:57.63,0:00:58.85,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yaklaşık on dokuz
+Dialogue: 0,0:00:58.85,0:00:59.66,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bin yıllık bir
+Dialogue: 0,0:00:59.66,0:01:01.66,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}atlatl kancası bulundu
+Dialogue: 0,0:01:01.66,0:01:02.81,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Artık tekmeden çok
+Dialogue: 0,0:01:02.81,0:01:03.85,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}uzaktasın
+Dialogue: 0,0:01:03.85,0:01:05.05,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Soru da değişti:
+Dialogue: 0,0:01:05.05,0:01:06.08,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ne kadar yaklaşman
+Dialogue: 0,0:01:06.08,0:01:07.20,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}gerektiği değil
+Dialogue: 0,0:01:07.20,0:01:08.17,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ne kadar uzaktan
+Dialogue: 0,0:01:08.17,0:01:09.40,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}vurabileceğin
