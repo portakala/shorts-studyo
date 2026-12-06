@@ -521,7 +521,7 @@ function update(t) {
   // S11: cross-section finds (lissoirs)
   if (si === 11) {
     hero.root.visible = false; finds.visible = true;
-    if (t > T.elli - 0.2) { lbl50.visible = true; lbl50.position.set(0, -0.95, ZF + 0.3); lbl50.scale.set(1.1 * pop(t, T.elli - 0.2), 0.34 * pop(t, T.elli - 0.2), 1); }
+    if (t > T.elli - 0.2) { lbl50.visible = true; lbl50.position.set(0, -1.32, ZF + 0.4); lbl50.scale.set(0.5 * pop(t, T.elli - 0.2), 0.156 * pop(t, T.elli - 0.2), 1); }
     if (t > T.kaburga - 0.2) [[-0.5, -1.2], [0.55, -1.55], [0.1, -1.95]].forEach(([x, y], i) => arrow3(yArrows[i], V(x - 0.4, y + 0.1, ZF + 0.15), V(1, -0.2, 0), ss(T.kaburga - 0.2 + i * 0.15, T.kaburga + 0.2 + i * 0.15, t), 0.7));
   }
   // S12: iceman in the snowy Alps
@@ -529,9 +529,9 @@ function update(t) {
     hero.root.visible = false; snowGround.visible = true; mountain.forEach(m => m.visible = true);
     ice.root.visible = true; ice.root.position.set(IX, 0.06, 0); ice.root.rotation.set(0, 0.25, 0); ice.pose({ ...P.stand, hdy: Math.sin(t) * 0.1 }, t); ice.root.updateMatrixWorld(true);
     snowfall(t, IX, 0, 40, 0.7);
-    if (t > T.bes - 0.2) { lbl53.visible = true; lbl53.position.set(IX, 2.15, 0.2); lbl53.scale.set(1.1 * pop(t, T.bes - 0.2), 0.34 * pop(t, T.bes - 0.2), 1); }
+    if (t > T.bes - 0.2) { lbl53.visible = true; lbl53.position.set(IX, 2.62, 0.2); lbl53.scale.set(1.1 * pop(t, T.bes - 0.2), 0.34 * pop(t, T.bes - 0.2), 1); }
     if (t > T.enaz - 0.2) { lbl53.visible = false; lbl5.visible = true; lbl5.position.set(IX, 2.5, 0.2); lbl5.scale.set(1.1 * pop(t, T.enaz - 0.2), 0.34 * pop(t, T.enaz - 0.2), 1);
-      animalIcons.forEach((a, i) => { a.visible = t > T.enaz + i * 0.18; a.position.set(IX + [-0.95, -0.6, 0, 0.6, 0.95][i], 2.12, 0.3); a.scale.setScalar(pop(t, T.enaz + i * 0.18)); a.rotation.y = t; }); }
+      animalIcons.forEach((a, i) => { a.visible = t > T.enaz + i * 0.18; a.position.set(IX + [-0.7, -0.7, 0.7, 0.7, 0.7][i], [1.4, 1.0, 1.4, 1.0, 0.6][i], 0.3); a.scale.setScalar(pop(t, T.enaz + i * 0.18)); a.rotation.y = t; }); }
     if (t > T.sapka - 0.1) { animalIcons.forEach(a => a.visible = false); lbl5.visible = false; const hp = V(0, 0, 0); hat.getWorldPosition(hp); arrow3(yArrows[0], hp.clone().add(V(0.0, 0.62, 0.1)), V(0, -1, 0), ss(T.sapka - 0.1, T.sapka + 0.2, t), 1.0); }
     ice.root.visible = true;
   }
