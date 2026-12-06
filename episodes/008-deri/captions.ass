@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,4,8,90,90,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.85,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kış geliyor ve
+Dialogue: 0,0:00:00.85,0:00:01.74,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}üstünde
+Dialogue: 0,0:00:01.74,0:00:03.16,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}seni soğuktan koruyacak
+Dialogue: 0,0:00:03.16,0:00:04.49,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}hiçbir şey yok
+Dialogue: 0,0:00:04.49,0:00:05.90,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Avladığın geyiğin postunu
+Dialogue: 0,0:00:05.90,0:00:07.29,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}sırtına atarsın
+Dialogue: 0,0:00:07.29,0:00:08.37,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ama birkaç gün
+Dialogue: 0,0:00:08.37,0:00:10.03,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}sonra kokmaya başlar
+Dialogue: 0,0:00:10.03,0:00:11.46,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}deri çürüyor
+Dialogue: 0,0:00:11.46,0:00:12.42,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Nemli deri
+Dialogue: 0,0:00:12.42,0:00:13.53,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bakteriler için bir
+Dialogue: 0,0:00:13.53,0:00:14.48,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}sofradır
+Dialogue: 0,0:00:14.48,0:00:16.44,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Güneşte kurutmayı denersin
+Dialogue: 0,0:00:16.44,0:00:17.51,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bu kez tahta
+Dialogue: 0,0:00:17.51,0:00:18.66,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}gibi sertleşir
+Dialogue: 0,0:00:18.66,0:00:19.98,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}eğince çatlar
+Dialogue: 0,0:00:19.98,0:00:21.36,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Çünkü kuruyan lifler
+Dialogue: 0,0:00:21.36,0:00:22.75,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}birbirine yapıştı
+Dialogue: 0,0:00:23.10,0:00:24.50,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Önce derinin iç
+Dialogue: 0,0:00:24.50,0:00:25.45,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yüzündeki et ve
+Dialogue: 0,0:00:25.45,0:00:26.48,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yağı taş bir
+Dialogue: 0,0:00:26.48,0:00:28.38,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kazıyıcıyla temizlersin
+Dialogue: 0,0:00:28.38,0:00:30.00,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Sonra hayvanın beynini
+Dialogue: 0,0:00:30.00,0:00:31.92,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ezip deriye yedirirsin
+Dialogue: 0,0:00:31.92,0:00:33.13,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Beyindeki yağlar
+Dialogue: 0,0:00:33.13,0:00:35.13,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}derinin liflerini kaplar
+Dialogue: 0,0:00:35.13,0:00:36.38,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Deri kururken onu
+Dialogue: 0,0:00:36.38,0:00:37.43,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}durmadan gerer
+Dialogue: 0,0:00:37.43,0:00:38.63,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ovalarsın
+Dialogue: 0,0:00:38.63,0:00:40.48,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Lifler birbirine yapışamaz
+Dialogue: 0,0:00:40.48,0:00:42.06,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}deri yumuşak kalır
+Dialogue: 0,0:00:42.06,0:00:43.35,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Son olarak dumanda
+Dialogue: 0,0:00:43.35,0:00:44.57,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}tütsülersin
+Dialogue: 0,0:00:44.57,0:00:46.05,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}böylece ıslansa bile
+Dialogue: 0,0:00:46.05,0:00:47.71,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yeniden sertleşmez
+Dialogue: 0,0:00:48.27,0:00:49.12,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Fransa'da
+Dialogue: 0,0:00:49.12,0:00:50.98,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Neandertallerin yaklaşık elli
+Dialogue: 0,0:00:50.98,0:00:52.07,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bin yıl önce
+Dialogue: 0,0:00:52.07,0:00:53.71,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}geyik kaburgasından yaptığı
+Dialogue: 0,0:00:53.71,0:00:54.89,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}deri düzleme aletleri
+Dialogue: 0,0:00:54.89,0:00:55.77,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bulundu
+Dialogue: 0,0:00:55.77,0:00:57.18,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Alplerdeki beş bin
+Dialogue: 0,0:00:57.18,0:00:58.13,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}üç yüz yıllık
+Dialogue: 0,0:00:58.13,0:00:59.21,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Buz Adam Ötzi'nin
+Dialogue: 0,0:00:59.21,0:01:00.69,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}giysileri ise en
+Dialogue: 0,0:01:00.69,0:01:01.42,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}az beş farklı
+Dialogue: 0,0:01:01.42,0:01:03.09,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}hayvanın derisindendi
+Dialogue: 0,0:01:03.09,0:01:05.02,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Şapkası ayı kürküydü
+Dialogue: 0,0:01:05.02,0:01:06.50,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kış yine geliyor
+Dialogue: 0,0:01:06.50,0:01:07.15,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Ama bu kez
+Dialogue: 0,0:01:07.15,0:01:07.92,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}üstünde
+Dialogue: 0,0:01:07.92,0:01:09.51,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kendi ellerinle yumuşattığın
+Dialogue: 0,0:01:09.51,0:01:10.70,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bir deri var
