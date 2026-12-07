@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,4,8,90,90,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.07,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Suyu taşıyacak bir
+Dialogue: 0,0:00:01.07,0:00:02.10,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kabın yok
+Dialogue: 0,0:00:02.10,0:00:03.12,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}avucuna aldığın su
+Dialogue: 0,0:00:03.12,0:00:04.69,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}parmaklarının arasından akıp
+Dialogue: 0,0:00:04.69,0:00:05.54,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}gidiyor
+Dialogue: 0,0:00:05.54,0:00:07.17,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Dere kenarındaki kilden
+Dialogue: 0,0:00:07.17,0:00:08.90,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bir kap yoğurursun
+Dialogue: 0,0:00:08.90,0:00:09.98,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Güneşte kurur
+Dialogue: 0,0:00:09.98,0:00:10.74,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ama içine su
+Dialogue: 0,0:00:10.74,0:00:12.49,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}koyunca yeniden çamura
+Dialogue: 0,0:00:12.49,0:00:13.30,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}döner
+Dialogue: 0,0:00:13.30,0:00:15.19,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kabı ateşe atarsın
+Dialogue: 0,0:00:15.19,0:00:16.46,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bir çatırtı ve
+Dialogue: 0,0:00:16.46,0:00:17.82,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kap patlar
+Dialogue: 0,0:00:17.82,0:00:18.95,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kilin içinde kalan
+Dialogue: 0,0:00:18.95,0:00:20.47,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}su buhara dönüştü
+Dialogue: 0,0:00:20.47,0:00:21.84,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}çıkacak yol bulamayınca
+Dialogue: 0,0:00:21.84,0:00:23.28,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}duvarı parçaladı
+Dialogue: 0,0:00:23.28,0:00:24.25,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bu kez kile
+Dialogue: 0,0:00:24.25,0:00:25.23,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kum ve ezilmiş
+Dialogue: 0,0:00:25.23,0:00:26.49,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}taş katarsın
+Dialogue: 0,0:00:26.49,0:00:27.69,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Bu sert taneler
+Dialogue: 0,0:00:27.69,0:00:29.26,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}büzülmeyi azaltır
+Dialogue: 0,0:00:29.26,0:00:31.84,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}çatlakların ilerlemesini durdurur
+Dialogue: 0,0:00:31.84,0:00:32.94,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Yeni kabı günlerce
+Dialogue: 0,0:00:32.94,0:00:33.85,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}gölgede
+Dialogue: 0,0:00:33.85,0:00:35.57,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yavaşça kurutursun
+Dialogue: 0,0:00:35.57,0:00:36.85,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}İçindeki nem böylece
+Dialogue: 0,0:00:36.85,0:00:37.81,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ağır ağır dışarı
+Dialogue: 0,0:00:37.81,0:00:38.55,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}çıkar
+Dialogue: 0,0:00:38.55,0:00:39.43,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Sonra bir çukur
+Dialogue: 0,0:00:39.43,0:00:40.58,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kazarsın
+Dialogue: 0,0:00:40.58,0:00:41.77,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kabı önce ateşin
+Dialogue: 0,0:00:41.77,0:00:43.03,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}kenarında ısıtır
+Dialogue: 0,0:00:43.03,0:00:44.47,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}ardından üstünü odunlarla
+Dialogue: 0,0:00:44.47,0:00:45.50,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}örtersin
+Dialogue: 0,0:00:45.50,0:00:46.63,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Yaklaşık altı yüz
+Dialogue: 0,0:00:46.63,0:00:47.83,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}derecenin üstünde kil
+Dialogue: 0,0:00:47.83,0:00:48.88,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}geri dönmez biçimde
+Dialogue: 0,0:00:48.88,0:00:49.82,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}değişir
+Dialogue: 0,0:00:49.82,0:00:51.09,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Artık suda erimeyen
+Dialogue: 0,0:00:51.09,0:00:52.49,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bir seramiktir
+Dialogue: 0,0:00:52.49,0:00:53.59,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Çin'deki bir mağarada
+Dialogue: 0,0:00:53.59,0:00:55.34,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bulunan çömlek parçaları
+Dialogue: 0,0:00:55.34,0:00:56.49,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yaklaşık yirmi bin
+Dialogue: 0,0:00:56.49,0:00:57.75,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}yıllıktır
+Dialogue: 0,0:00:57.75,0:00:59.13,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Çekya'da ise yirmi
+Dialogue: 0,0:00:59.13,0:00:59.91,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}altı bin yıllık
+Dialogue: 0,0:00:59.91,0:01:01.53,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}pişmiş kil heykelcikler
+Dialogue: 0,0:01:01.53,0:01:02.40,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bulundu
+Dialogue: 0,0:01:02.40,0:01:03.92,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Su artık parmaklarının
+Dialogue: 0,0:01:03.92,0:01:05.31,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}arasından akmıyor
+Dialogue: 0,0:01:05.31,0:01:06.68,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}Kendi ateşinde pişirdiğin
+Dialogue: 0,0:01:06.68,0:01:08.05,Cap,,0,0,0,,{\fad(60,60)\t(0,120,\fscx100\fscy100)\fscx92\fscy92}bir kapta duruyor
