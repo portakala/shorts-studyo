@@ -10,7 +10,7 @@ Durum: [x] yapıldı (link) · [ ] yapılmadı. Sırayla git; her konu fiziksel 
 - [x] 006 Yırtıcılardan korunmak için gece kampı (ateş, çit, yükseklik) — https://www.youtube.com/watch?v=HoiXU3YpQ8o
 - [x] 007 Mızrak ve atlatl ile avlanmak (kaldıraç, menzil) — https://www.youtube.com/watch?v=0ej7fV6YjDA
 - [x] 008 Soğuktan korunmak: deri giysi ve tabaklama — https://www.youtube.com/watch?v=Od8o0uI_cZ4
-- [ ] 009 İlk çömleği pişirmek (kil, temper, çatlama, çukur fırın)
+- [~] 009 İlk çömleği pişirmek (kil, temper, çatlama, çukur fırın) — VİDEO HAZIR, YÜKLENMEDİ (Windsor günlük YouTube kapasitesi dolu, 2026-12-07). Yeniden üretme; `video/009-comlek` dalındaki mp4 ile yalnızca 9-10. adımları yap.
 - [ ] 010 Nehri geçmek: sal ve kütük kano
 - [ ] 011 Yön bulmak: güneş, yıldızlar, yosun yanılgısı
 - [ ] 012 Balık tutmak: kemik olta, ağ ve balık kapanı
