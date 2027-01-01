@@ -96,7 +96,7 @@ python ~/.claude/skills/animasyon-studyosu/scripts/studyo.py ortam
 Ayrıntı ve Windows: [`kurulum.md`](animasyon-studyosu/references/kurulum.md). Claude Desktop sohbeti: `animasyon-studyosu.zip` dosyasını beceri olarak yükle ([resmî yardım](https://support.claude.com/en/articles/12512180-using-skills-in-claude)).
 
 ## Ne denendi, ne denenmedi
-Denendi: otomatik testler (onay, bütçe, yarım iş, ComfyUI ve ElevenLabs yolları sahte sunucuyla) ve 23 çekimlik, 97 saniyelik örnek bölümün 16:9 1080p üretimi. Örnekteki ses `taslak` yer tutucudur, gerçek Türkçe konuşma değildir.
+Denendi (yalnız Linux): 15 otomatik testin tamamı geçti (onay, bütçe, yarım iş, fal, ComfyUI ve ElevenLabs yolları sahte sunucuyla); 23 çekimlik, 97 saniyelik örnek bölüm 16:9 ve 9:16 1080p üretildi; aynı sahnelerin tekrarıyla 92 çekimlik, 6,5 dakikalık bölüm 360p taslak olarak kuruldu. 1080p uzun bölüm ve 20 dakika denenmedi. Örnekteki ses `taslak` yer tutucudur, gerçek Türkçe konuşma değildir.
 
 Denenmedi: gerçek fal.ai, ElevenLabs, Piper ve ComfyUI çağrıları; Windows ve macOS; Claude Desktop kutusu; yapay zekâ kliplerinde gerçek yüz tutarlılığı.
 
