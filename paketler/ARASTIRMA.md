@@ -3,7 +3,7 @@
 Tarih: 1 Ocak 2027. On altı depo klonlanıp SKILL.md dosyaları ve betikleri okundu; hiçbiri kurulmadı, ücretli servis çağrılmadı.
 
 ## Sonuç
-Hiçbir hazır beceri istenenin tamamını (uzun bölüm, kilitli karakter, Türkçe ses, iki oran, ücretsiz başlangıç, maliyet onayı) tek başına karşılamıyor. Bu yüzden en iyi yöntemler birleştirilip yeni bir paket yazıldı: [`animasyon-studyosu`](animasyon-studyosu/SKILL.md). Ücretsiz yerel animasyon motoruyla hemen çalışır; istenen çekimler onayla Kling, Seedance, Gemini Omni, PixVerse ya da Wan ile üretilir.
+Hiçbir hazır beceri istenenin tamamını (uzun bölüm, kilitli karakter, Türkçe ses, iki oran, ücretsiz başlangıç, maliyet onayı) tek başına karşılamıyor. Bu yüzden en iyi yöntemler birleştirilip yeni bir paket yazıldı: [`animasyon-studyosu`](../.claude/skills/animasyon-studyosu/SKILL.md). Ücretsiz yerel animasyon motoruyla hemen çalışır; istenen çekimler onayla Kling, Seedance, Gemini Omni, PixVerse ya da Wan ile üretilir.
 
 Hazır bir beceri tercih edilirse: kapalı abonelikle en kolay yol **Kling resmî eklentisi**, en iyi dizi yöntemi **gyoridavid/short-drama-skills**, ücretsiz ve yerel yapay zekâ için **MCKRUZ/comfyui-expert**.
 
@@ -88,12 +88,12 @@ Masaüstü uygulamasının **Code** sekmesi Claude Code'dur; oradan tam işlev a
 ## Kurulum
 Onaydan sonra:
 ```bash
-mkdir -p ~/.claude/skills && cp -r paketler/animasyon-studyosu ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -r .claude/skills/animasyon-studyosu ~/.claude/skills/
 cd ~/.claude/skills/animasyon-studyosu/motor && npm install playwright && npx playwright install chromium
 python -m pip install numpy pillow
 python ~/.claude/skills/animasyon-studyosu/scripts/studyo.py ortam
 ```
-Ayrıntı ve Windows: [`kurulum.md`](animasyon-studyosu/references/kurulum.md). Claude Desktop sohbeti: `animasyon-studyosu.zip` dosyasını beceri olarak yükle ([resmî yardım](https://support.claude.com/en/articles/12512180-using-skills-in-claude)).
+Ayrıntı ve Windows: [`kurulum.md`](../.claude/skills/animasyon-studyosu/references/kurulum.md). Claude Desktop sohbeti: `animasyon-studyosu.zip` dosyasını beceri olarak yükle ([resmî yardım](https://support.claude.com/en/articles/12512180-using-skills-in-claude)).
 
 ## Ne denendi, ne denenmedi
 Denendi (yalnız Linux): 15 otomatik testin tamamı geçti (onay, bütçe, yarım iş, fal, ComfyUI ve ElevenLabs yolları sahte sunucuyla); 23 çekimlik, 97 saniyelik örnek bölüm 16:9 ve 9:16 1080p üretildi; aynı sahnelerin tekrarıyla 92 çekimlik, 6,5 dakikalık bölüm 360p taslak olarak kuruldu. 1080p uzun bölüm ve 20 dakika denenmedi. Örnekteki ses `taslak` yer tutucudur, gerçek Türkçe konuşma değildir.
