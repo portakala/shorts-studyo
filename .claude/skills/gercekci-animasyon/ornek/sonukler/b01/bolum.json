@@ -1,0 +1,785 @@
+{
+ "baslik": "Işığı Kapat",
+ "sahneler": [
+  {
+   "id": "1",
+   "mekan": "cadde",
+   "saat": "gunbatimi",
+   "hava": "kul",
+   "hava_en": "drifting ash",
+   "muzik": "huzun",
+   "ortam": [
+    "ruzgar"
+   ],
+   "cekimler": [
+    {
+     "id": "1a",
+     "olcek": "cok_genis",
+     "kamera": "takip",
+     "karakterler": [
+      {
+       "k": "kerem",
+       "x": -150,
+       "x2": 70,
+       "elde": "levye"
+      },
+      {
+       "k": "ada",
+       "x": -225,
+       "x2": -5
+      }
+     ],
+     "sure": 5.5,
+     "yazi": {
+      "metin": "SÖNÜKLER",
+      "alt": "1. Bölüm: Işığı Kapat"
+     },
+     "replikler": [
+      {
+       "k": "anlatici",
+       "metin": "İki yüz on birinci gün. Güneş batıyor.",
+       "an": 2.2
+      }
+     ],
+     "aksiyon_en": "Kerem and Ada walk along the empty street at sunset",
+     "gecis": "erit"
+    },
+    {
+     "id": "1b",
+     "olcek": "orta",
+     "kamera": "el",
+     "karakterler": [
+      {
+       "k": "kerem",
+       "x": -40,
+       "poz": "rahat",
+       "ifade": "supheli"
+      },
+      {
+       "k": "ada",
+       "x": 46,
+       "yon": -1,
+       "ifade": "yorgun"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "ada",
+       "metin": "Kerem abi, bir tane fener yaksak?"
+      },
+      {
+       "k": "kerem",
+       "metin": "Yakamayız. Biliyorsun."
+      }
+     ],
+     "aksiyon_en": "Ada looks up at Kerem, he scans the street"
+    },
+    {
+     "id": "1c",
+     "olcek": "yakin",
+     "kamera": "it",
+     "karakterler": [
+      {
+       "k": "ada",
+       "x": 0,
+       "yon": -1,
+       "ifade": "korku"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "ada",
+       "metin": "Işığa geliyorlar, değil mi?"
+      }
+     ],
+     "aksiyon_en": "close on Ada, afraid"
+    },
+    {
+     "id": "1d",
+     "olcek": "genis",
+     "kamera": "sabit",
+     "karakterler": [
+      {
+       "k": "sonuk",
+       "x": 250,
+       "x2": 150,
+       "yon": -1,
+       "poz": "hasta"
+      },
+      {
+       "k": "sonuk",
+       "x": -330,
+       "x2": -250,
+       "poz": "hasta",
+       "derinlik": 0.8
+      }
+     ],
+     "sure": 3.6,
+     "sesler": [
+      {
+       "ad": "hirilti",
+       "an": 0.6,
+       "guc": 0.8
+      }
+     ],
+     "aksiyon_en": "two Dimmed figures drag themselves across the street",
+     "not": "Sönükler"
+    },
+    {
+     "id": "1e",
+     "olcek": "yakin",
+     "kamera": "hizli_it",
+     "karakterler": [
+      {
+       "k": "kerem",
+       "x": 0,
+       "ifade": "saskin",
+       "ifade2": "kararli",
+       "an": 1.0
+      }
+     ],
+     "replikler": [
+      {
+       "k": "kerem",
+       "metin": "Dükkâna. Koş!",
+       "an": 0.7
+      }
+     ],
+     "sesler": [
+      {
+       "ad": "kalp",
+       "an": 0.1,
+       "guc": 0.9
+      }
+     ],
+     "aksiyon_en": "Kerem's eyes widen, then he decides"
+    },
+    {
+     "id": "1f",
+     "olcek": "genis",
+     "kamera": "takip",
+     "karakterler": [
+      {
+       "k": "kerem",
+       "x": -160,
+       "x2": 420,
+       "elde": "levye"
+      },
+      {
+       "k": "ada",
+       "x": -250,
+       "x2": 330
+      }
+     ],
+     "sure": 2.6,
+     "aksiyon_en": "Kerem and Ada sprint across the street",
+     "gecis": "karart"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "mekan": "dukkan",
+   "saat": "gece",
+   "muzik": "gerilim",
+   "ortam": [
+    "ic"
+   ],
+   "cekimler": [
+    {
+     "id": "2a",
+     "olcek": "genis",
+     "kamera": "it",
+     "karakterler": [
+      {
+       "k": "yusuf",
+       "x": -150,
+       "poz": "tetikte",
+       "elde": "levye",
+       "ifade": "supheli"
+      },
+      {
+       "k": "defne",
+       "x": -60,
+       "poz": "kavusuk",
+       "ifade": "supheli"
+      },
+      {
+       "k": "kerem",
+       "x": 230,
+       "x2": 120,
+       "yon": -1
+      },
+      {
+       "k": "ada",
+       "x": 300,
+       "x2": 185,
+       "yon": -1
+      }
+     ],
+     "sure": 4.2,
+     "sesler": [
+      {
+       "ad": "kapi",
+       "an": 0.2,
+       "guc": 1
+      }
+     ],
+     "replikler": [
+      {
+       "k": "yusuf",
+       "metin": "Kapıyı kapat. Çabuk.",
+       "an": 1.6
+      }
+     ],
+     "aksiyon_en": "Kerem and Ada rush into the dark workshop where Yusuf and Defne wait"
+    },
+    {
+     "id": "2b",
+     "olcek": "gogus",
+     "kamera": "el",
+     "karakterler": [
+      {
+       "k": "defne",
+       "x": 0,
+       "ifade": "ofke"
+      },
+      {
+       "k": "kerem",
+       "x": 0,
+       "omuz": "sag"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "defne",
+       "metin": "Seni mi takip ettiler?"
+      },
+      {
+       "k": "defne",
+       "metin": "Bir çocuğu akşam dışarı çıkardın!",
+       "duygu": "ofke"
+      }
+     ],
+     "aksiyon_en": "over Kerem's shoulder, Defne confronts him"
+    },
+    {
+     "id": "2c",
+     "olcek": "orta",
+     "kamera": "el",
+     "karakterler": [
+      {
+       "k": "kerem",
+       "x": 0,
+       "yon": -1,
+       "ifade": "kararli",
+       "poz": "rahat"
+      },
+      {
+       "k": "defne",
+       "x": 0,
+       "omuz": "sol"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "kerem",
+       "metin": "İlaç lazımdı. Başka yolu yoktu."
+      }
+     ],
+     "aksiyon_en": "over Defne's shoulder, Kerem answers"
+    },
+    {
+     "id": "2d",
+     "olcek": "boy",
+     "kamera": "it",
+     "karakterler": [
+      {
+       "k": "ada",
+       "x": -20,
+       "poz": "comel",
+       "poz2": "el_goster",
+       "an": 1.4,
+       "ifade": "saskin",
+       "elde": "telsiz"
+      },
+      {
+       "k": "yusuf",
+       "x": 95,
+       "yon": -1,
+       "poz": "rahat"
+      }
+     ],
+     "sesler": [
+      {
+       "ad": "telsiz",
+       "an": 0.4,
+       "guc": 0.9
+      }
+     ],
+     "replikler": [
+      {
+       "k": "ada",
+       "metin": "Yusuf dede, telsiz konuşuyor.",
+       "an": 1.3
+      }
+     ],
+     "aksiyon_en": "Ada finds a radio crackling to life"
+    },
+    {
+     "id": "2e",
+     "olcek": "cok_yakin",
+     "kamera": "sabit",
+     "karakterler": [
+      {
+       "k": "yusuf",
+       "x": 0,
+       "ifade": "saskin"
+      }
+     ],
+     "sesler": [
+      {
+       "ad": "telsiz",
+       "an": 0,
+       "guc": 0.5
+      },
+      {
+       "ad": "telsiz",
+       "an": 3.2,
+       "guc": 0.5
+      }
+     ],
+     "replikler": [
+      {
+       "k": "anlatici",
+       "metin": "Kuleyi yaktık. Duyan varsa gelsin. Işık burada.",
+       "dis_ses": true,
+       "an": 0.8
+      }
+     ],
+     "aksiyon_en": "Yusuf listens, stunned"
+    },
+    {
+     "id": "2f",
+     "olcek": "orta",
+     "kamera": "egik",
+     "karakterler": [
+      {
+       "k": "defne",
+       "x": -45,
+       "ifade": "korku",
+       "poz": "anlat"
+      },
+      {
+       "k": "kerem",
+       "x": 48,
+       "yon": -1,
+       "ifade": "supheli",
+       "poz": "kavusuk"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "defne",
+       "metin": "Işık mı yakmışlar? Delirmişler."
+      },
+      {
+       "k": "kerem",
+       "metin": "Ya da korkmuyorlar.",
+       "bosluk": 0.5
+      }
+     ],
+     "aksiyon_en": "Defne and Kerem exchange a look"
+    },
+    {
+     "id": "2g",
+     "olcek": "yakin",
+     "kamera": "it",
+     "karakterler": [
+      {
+       "k": "yusuf",
+       "x": 0,
+       "yon": -1,
+       "ifade": "uzgun"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "yusuf",
+       "metin": "O ses... O benim oğlumun sesi.",
+       "an": 0.8
+      }
+     ],
+     "aksiyon_en": "Yusuf, tears in his eyes",
+     "gecis": "karart"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "mekan": "orman",
+   "saat": "gece",
+   "hava": "sis",
+   "hava_en": "low mist",
+   "muzik": "gerilim",
+   "ortam": [
+    "gece"
+   ],
+   "cekimler": [
+    {
+     "id": "3a",
+     "olcek": "cok_genis",
+     "kamera": "kaydir_sag",
+     "karakterler": [
+      {
+       "k": "kerem",
+       "x": -90,
+       "x2": 40
+      },
+      {
+       "k": "defne",
+       "x": -160,
+       "x2": -35
+      },
+      {
+       "k": "yusuf",
+       "x": -235,
+       "x2": -110
+      },
+      {
+       "k": "ada",
+       "x": -290,
+       "x2": -160
+      }
+     ],
+     "sure": 5,
+     "replikler": [
+      {
+       "k": "anlatici",
+       "metin": "Gece yürümek kolaydır. Yeter ki kimse ışık yakmasın.",
+       "an": 0.5
+      }
+     ],
+     "aksiyon_en": "the four walk in single file through the dark forest",
+     "gecis": "erit"
+    },
+    {
+     "id": "3b",
+     "olcek": "orta",
+     "kamera": "el",
+     "karakterler": [
+      {
+       "k": "defne",
+       "x": -40,
+       "poz": "rahat",
+       "ifade": "korku"
+      },
+      {
+       "k": "yusuf",
+       "x": 52,
+       "yon": -1,
+       "ifade": "yorgun"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "defne",
+       "metin": "Yusuf Usta, ya tuzaksa?"
+      },
+      {
+       "k": "yusuf",
+       "metin": "Tuzaksa da oğlum orada, kızım."
+      }
+     ],
+     "aksiyon_en": "Defne whispers to Yusuf"
+    },
+    {
+     "id": "3c",
+     "olcek": "boy",
+     "kamera": "sarsinti",
+     "karakterler": [
+      {
+       "k": "sonuk",
+       "x": 130,
+       "x2": 70,
+       "yon": -1,
+       "poz": "hasta"
+      },
+      {
+       "k": "kerem",
+       "x": -90,
+       "poz": "tetikte",
+       "poz2": "savur",
+       "an": 1.1,
+       "elde": "levye",
+       "ifade": "ofke"
+      }
+     ],
+     "sure": 2.6,
+     "darbe": [
+      1.5
+     ],
+     "sesler": [
+      {
+       "ad": "hirilti",
+       "an": 0,
+       "guc": 1
+      },
+      {
+       "ad": "vuruntu",
+       "an": 1.5,
+       "guc": 1
+      }
+     ],
+     "aksiyon_en": "a Dimmed steps out of the dark, Kerem pushes it back with the crowbar"
+    },
+    {
+     "id": "3d",
+     "olcek": "yakin",
+     "kamera": "el",
+     "karakterler": [
+      {
+       "k": "ada",
+       "x": 0,
+       "ifade": "korku",
+       "ifade2": "saskin",
+       "an": 1.4
+      }
+     ],
+     "replikler": [
+      {
+       "k": "ada",
+       "metin": "Kerem abi... Bak.",
+       "an": 1.2
+      }
+     ],
+     "aksiyon_en": "Ada stares at something above the trees"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "mekan": "yol",
+   "saat": "safak",
+   "hava": "sis",
+   "hava_en": "thin dawn mist",
+   "muzik": "umut",
+   "ortam": [
+    "ruzgar"
+   ],
+   "cekimler": [
+    {
+     "id": "4a",
+     "olcek": "genis",
+     "kamera": "yuksel",
+     "karakterler": [
+      {
+       "k": "kerem",
+       "x": -70,
+       "arka": true
+      },
+      {
+       "k": "ada",
+       "x": -10,
+       "arka": true
+      },
+      {
+       "k": "defne",
+       "x": 50,
+       "arka": true
+      },
+      {
+       "k": "yusuf",
+       "x": 115,
+       "arka": true
+      }
+     ],
+     "sure": 4.5,
+     "replikler": [
+      {
+       "k": "anlatici",
+       "metin": "Kule gerçekten yanıyordu.",
+       "an": 1.4
+      }
+     ],
+     "aksiyon_en": "seen from behind, the four look at a distant lit tower at dawn",
+     "gecis": "erit"
+    },
+    {
+     "id": "4b",
+     "olcek": "gogus",
+     "kamera": "it",
+     "karakterler": [
+      {
+       "k": "yusuf",
+       "x": 0,
+       "ifade": "gulumse"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "yusuf",
+       "metin": "Söylemiştim. Oğlum orada."
+      }
+     ],
+     "aksiyon_en": "Yusuf smiles"
+    },
+    {
+     "id": "4c",
+     "olcek": "yakin",
+     "kamera": "it",
+     "karakterler": [
+      {
+       "k": "kerem",
+       "x": 0,
+       "yon": -1,
+       "ifade": "notr",
+       "ifade2": "korku",
+       "an": 1.8
+      }
+     ],
+     "replikler": [
+      {
+       "k": "kerem",
+       "metin": "Defne... Kulenin altına bak.",
+       "an": 1.2
+      }
+     ],
+     "sesler": [
+      {
+       "ad": "kalp",
+       "an": 0.2,
+       "guc": 0.8
+      }
+     ],
+     "aksiyon_en": "Kerem's expression falls"
+    },
+    {
+     "id": "4d",
+     "olcek": "cok_genis",
+     "kamera": "cek",
+     "karakterler": [
+      {
+       "k": "sonuk",
+       "x": -345,
+       "x2": -325,
+       "poz": "hasta",
+       "derinlik": 0.4
+      },
+      {
+       "k": "sonuk",
+       "x": -262,
+       "x2": -232,
+       "poz": "hasta",
+       "derinlik": 2.2
+      },
+      {
+       "k": "sonuk",
+       "x": -171,
+       "x2": -145,
+       "poz": "hasta",
+       "derinlik": 1.1
+      },
+      {
+       "k": "sonuk",
+       "x": -95,
+       "x2": -77,
+       "poz": "hasta",
+       "derinlik": 2.8
+      },
+      {
+       "k": "sonuk",
+       "x": 12,
+       "x2": 46,
+       "poz": "hasta",
+       "derinlik": 0.2
+      },
+      {
+       "k": "sonuk",
+       "x": 78,
+       "x2": 100,
+       "poz": "hasta",
+       "derinlik": 1.9
+      },
+      {
+       "k": "sonuk",
+       "x": 190,
+       "x2": 218,
+       "poz": "hasta",
+       "derinlik": 1.4
+      },
+      {
+       "k": "sonuk",
+       "x": 301,
+       "x2": 325,
+       "poz": "hasta",
+       "derinlik": 2.5
+      }
+     ],
+     "sure": 5,
+     "sesler": [
+      {
+       "ad": "hirilti",
+       "an": 0.3,
+       "guc": 0.9
+      },
+      {
+       "ad": "hirilti",
+       "an": 1.9,
+       "guc": 0.9
+      },
+      {
+       "ad": "yukselis",
+       "an": 2.2,
+       "guc": 1
+      }
+     ],
+     "aksiyon_en": "dozens of Dimmed walk toward the light",
+     "gecis": "kes"
+    },
+    {
+     "id": "4e",
+     "olcek": "cok_yakin",
+     "kamera": "hizli_it",
+     "karakterler": [
+      {
+       "k": "defne",
+       "x": 0,
+       "ifade": "korku"
+      }
+     ],
+     "replikler": [
+      {
+       "k": "defne",
+       "metin": "Bizi değil... Onları çağırıyorlar.",
+       "an": 0.5
+      }
+     ],
+     "sesler": [
+      {
+       "ad": "gum",
+       "an": 3.3,
+       "guc": 1
+      }
+     ],
+     "aksiyon_en": "Defne whispers in horror",
+     "gecis": "karart"
+    },
+    {
+     "id": "4f",
+     "olcek": "orta",
+     "kamera": "sabit",
+     "karakterler": [],
+     "sure": 2.6,
+     "siyah": true,
+     "yazi": {
+      "metin": "Devam edecek"
+     }
+    }
+   ],
+   "ek": {
+    "kule": 20
+   }
+  }
+ ]
+}

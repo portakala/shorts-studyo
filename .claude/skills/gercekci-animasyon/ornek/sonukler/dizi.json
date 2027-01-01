@@ -1,0 +1,153 @@
+{
+ "ad": "Sönükler",
+ "dil": "tr",
+ "oran": "16:9",
+ "cozunurluk": "1080p",
+ "fps": 24,
+ "motor": "yerel",
+ "ses_motoru": "taslak",
+ "butce_usd": 0,
+ "video_modeli": "kling4",
+ "video_cozunurluk": "720p",
+ "stil_en": "2D animated adult drama, semi-realistic digital painting, soft volumetric shading, no ink outlines, fine hair strands, weathered painted backgrounds, rim light, muted cinematic grade",
+ "anlatici": {
+  "ses": {
+   "perde": 104,
+   "hiz": 0.95
+  }
+ },
+ "karakterler": {
+  "kerem": {
+   "ad": "Kerem",
+   "kimlik_en": "Kerem, a 41-year-old man, 184 cm, lean, light brown skin, messy dark brown hair, short stubble, thin diagonal scar on his right cheek, worn olive-brown field jacket over a grey-blue t-shirt, dark blue work trousers, old leather boots, brown canvas backpack",
+   "cizim": {
+    "boy": 184,
+    "yas": 41,
+    "ten": "#c48a63",
+    "sac": "#2a211d",
+    "sacTipi": "daginik",
+    "sakal": "kirli",
+    "ust": "ceket",
+    "ustRenk": "#55503d",
+    "icRenk": "#7d8a8c",
+    "altRenk": "#3a4150",
+    "yara": "sag",
+    "aksesuar": [
+     "sirt_cantasi"
+    ]
+   },
+   "ses": {
+    "perde": 112,
+    "hiz": 1.0,
+    "piper_model": "tr_TR-fahrettin-medium.onnx"
+   }
+  },
+  "defne": {
+   "ad": "Defne",
+   "kimlik_en": "Defne, a 29-year-old woman, 168 cm, slim, fair olive skin, reddish-brown hair in a ponytail, green eyes, faded brick-red hooded sweatshirt, mustard yellow scarf, black trousers, dark trainers",
+   "cizim": {
+    "boy": 168,
+    "cinsiyet": "k",
+    "yas": 29,
+    "ten": "#d9a683",
+    "sac": "#4a2a1c",
+    "sacTipi": "at_kuyrugu",
+    "goz": "#4c6a52",
+    "ust": "kapusonlu",
+    "ustRenk": "#7a3a32",
+    "icRenk": "#3b3b3f",
+    "altRenk": "#2f3338",
+    "aksesuar": [
+     "atki"
+    ],
+    "atkiRenk": "#b08a3a"
+   },
+   "ses": {
+    "perde": 205,
+    "hiz": 1.05,
+    "piper_model": "tr_TR-dfki-medium.onnx"
+   }
+  },
+  "yusuf": {
+   "ad": "Yusuf Usta",
+   "kimlik_en": "Yusuf, a 66-year-old man, 176 cm, weathered light brown skin, short grey hair, full grey beard, round glasses, dark knitted beanie, long slate-blue wool coat, brown trousers",
+   "cizim": {
+    "boy": 176,
+    "yas": 66,
+    "ten": "#b98562",
+    "sac": "#b9b4ab",
+    "sacTipi": "kisa",
+    "sakal": "sakal",
+    "ust": "palto",
+    "ustRenk": "#3f4a52",
+    "altRenk": "#4a4238",
+    "aksesuar": [
+     "bere",
+     "gozluk"
+    ]
+   },
+   "ses": {
+    "perde": 94,
+    "hiz": 0.9,
+    "piper_model": "tr_TR-fettah-medium.onnx"
+   }
+  },
+  "ada": {
+   "ad": "Ada",
+   "kimlik_en": "Ada, a 9-year-old girl, 132 cm, light brown skin, chin-length messy black hair, oversized moss-green parka, grey trousers, yellow rubber boots",
+   "cizim": {
+    "boy": 132,
+    "cinsiyet": "k",
+    "yas": 9,
+    "ten": "#cf9a74",
+    "sac": "#1f1a1a",
+    "sacTipi": "kut",
+    "ust": "parka",
+    "ustRenk": "#5d6b4a",
+    "altRenk": "#55585c",
+    "ayakRenk": "#b8902f"
+   },
+   "ses": {
+    "perde": 285,
+    "hiz": 1.08
+   }
+  },
+  "sonuk": {
+   "ad": "Sönük",
+   "kimlik_en": "a 'Dimmed' infected person, 175 cm, gaunt, grey ashen skin, pale clouded eyes, dark matted hair, torn grey shirt, dirt-stained trousers, slow dragging walk, no gore",
+   "cizim": {
+    "boy": 175,
+    "tur": "hasta",
+    "ten": "#b08a70",
+    "sac": "#3a342c",
+    "sacTipi": "daginik",
+    "ust": "gomlek",
+    "ustRenk": "#6a6f74",
+    "altRenk": "#40392f"
+   }
+  }
+ },
+ "mekanlar": {
+  "cadde": {
+   "ad": "Boş cadde",
+   "tip": "sehir",
+   "tarif_en": "abandoned small-city street, cracked asphalt, empty apartment blocks, dusty cars, leaning street lamp"
+  },
+  "dukkan": {
+   "ad": "Tamirci dükkânı",
+   "tip": "depo",
+   "tarif_en": "dark repair workshop interior, concrete walls, metal shelves, one high window",
+   "ek": {}
+  },
+  "yol": {
+   "ad": "Çevre yolu",
+   "tip": "otoyol",
+   "tarif_en": "overgrown ring road, rusted guard rail, abandoned cars, green road sign, hills behind"
+  },
+  "orman": {
+   "ad": "Çam ormanı",
+   "tip": "orman",
+   "tarif_en": "dense pine forest at night, bare trunks, low mist"
+  }
+ }
+}

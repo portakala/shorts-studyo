@@ -1,0 +1,14 @@
+{
+ "tarih": "2027-01-01",
+ "not": "USD. Arama sonuçlarındaki fal.ai sayfa özetlerinden ve fal rehberlerinden derlendi; fal.ai bu oturumdan açılamadığı için canlı sayfadan doğrulanmadı. Büyük işten önce https://fal.ai/pricing ve model sayfasından kontrol et, değişiklik varsa burayı güncelle. null = fiyat bulunamadı; o iş teklifi geçemez.",
+ "gorsel": {"nano-banana-2": {"1K": 0.08, "2K": 0.12, "4K": 0.16}},
+ "video": {
+  "kling4": {"720p": 0.157, "1080p": 0.235},
+  "seedance25": {"480p": 0.2205, "720p": 0.473, "1080p": 1.164},
+  "seedance20mini": {"480p": null, "720p": 0.1547},
+  "omni": {"360p": 0.03, "720p": 0.10, "1080p": 0.15, "4k": 0.30},
+  "pixverse": {"720p": 0.05},
+  "wan3": {"480p": 0.05, "720p": 0.10, "1080p": 0.20}
+ },
+ "dudak": {"sync-v3": {"usd_sn": null}}
+}
