@@ -44,7 +44,7 @@ dizim/
 | sure | en az süre (sn). Replik uzunsa kendiliğinden uzar; repliksiz çekimde zorunludur |
 | odak | kadrajın izleyeceği karakter anahtarları |
 | aksiyon_en | tek cümle, görünür eylem (yapay zekâ motorları kullanır) |
-| replikler | `{k, metin, duygu, an, bosluk, dis_ses}`; `k:"anlatici"` ekranda ağız oynatmaz |
+| replikler | `{k, metin, duygu, an, bosluk, dis_ses, filtre}`; `filtre:"telsiz"` sesi telsizden gelir gibi yapar; `k:"anlatici"` ekranda ağız oynatmaz |
 | sesler | `{ad, an, guc}`; ad: `adim gum kapi gicirti cam hirilti kalp telsiz gokgurultusu vuruntu yukselis` ya da `sesler/` dosyası |
 | yazi | `{metin, alt, y}` · `siyah:true` siyah kart |
 | darbe, simsek | an listesi (sn): kamera sarsıntısı, şimşek |
@@ -55,6 +55,7 @@ dizim/
 - x santimetre, sahne ortası 0; iki kişilik konuşmada ±45 iyi başlar. `x2` verilirse yürür; saniyede 210 cm'den hızlıysa koşar.
 - yon: 1 sağa, -1 sola bakar. Konuşanlar birbirine baksın: soldaki 1, sağdaki -1.
 - poz: `dur rahat kavusuk isaret nisan tetikte el_goster anlat comel otur cokmus korun savur hasta uzan bak_yukari`; `poz2` ve `ifade2`, `an` saniyesinde devreye girer.
+- `gecis` poz2'ye geçiş süresi (sn, varsayılan .6) · `jest` konuşma jestinin gücü (0 kapalı, 1 normal).
 - ifade: `notr kararli ofke korku uzgun saskin gulumse yorgun aci supheli`
 - elde: `fener levye tufek telsiz fotograf konserve` · `arka:true` sırtı dönük · `omuz:"sol"/"sag"` omuz üstü ön plan · derinlik 0–3 geride
 

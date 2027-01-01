@@ -86,14 +86,18 @@ def kucuk(m): return m.replace("I", "ı").replace("İ", "i").lower()
 SESSIZ = {"f": (.16, .2), "v": (.16, .2), "s": (.14, .1), "z": (.14, .1), "ş": (.2, .7), "ç": (.2, .6), "c": (.2, .5), "j": (.2, .6), "y": (.25, .1), "h": (.35, .2), "ğ": (.35, .3)}
 
 
-def harften_agiz(H, kare, fps):  # her karede o an (ve hemen sonra) söylenen harfin ağzı
-    L = []
+def harften_agiz(H, kare, fps, zarf=None):  # her karede o an (ve hemen sonra) söylenen harfin ağzı
+    G = [[h, a, H[i + 1][1] if i + 1 < len(H) and H[i + 1][1] - b < .14 else b] for i, (h, a, b) in enumerate(H)]  # harfler arası minik boşlukta ağız kapanmaz
+    kap = {min(kare - 1, max(0, round((a + min(b, a + .09)) / 2 * fps - .5))) for h, a, b in G if h in "mbp"}; L = []  # dudak harfi bir kareden kısa olsa da kapanır
     for n in range(kare):
-        t = (n + .5) / fps + .03; x = next((h for h, a, b in H if a <= t < b), None)
-        if x is None: q, hiz = (0., 0.), .6
+        t = (n + .5) / fps + .02; x = next((h for h, a, b in G if a <= t < b), None)
+        if n in kap: q, hiz = (0., .2), 1.
+        elif x is None: q, hiz = (0., 0.), .6
         elif x in "mbp": q, hiz = (0., .2), 1.
         elif x in UNLU: q, hiz = (UNLU[x][2] * .9, UNLU[x][3]), .68
         else: q, hiz = SESSIZ.get(x, (.22, .2)), .7
+        if zarf is not None:  # açıklık sesin şiddetini izler, sessizlikte kapanır
+            g = float(zarf[n]) if n < len(zarf) else 0.; q, hiz = ((0., q[1]), .8) if g < .07 else ((q[0] * (.4 + .75 * g ** .6), q[1]), hiz)
         o = L[-1] if L else (0., 0.); L.append([round(o[i] + (q[i] - o[i]) * hiz, 3) for i in (0, 1)])
     return L
 
@@ -134,8 +138,9 @@ def agiz(B, zc):  # kare başına [açıklık, yuvarlaklık]: gerçek ses zarfı
     for r in zc["replikler"]:
         if r["k"] == "anlatici": continue
         if r.get("harf"):
+            x, sr = wav_oku(B.kok / r["dosya"]); ad = sr / B.fps; n = int(len(x) / ad) + 3; e = np.array([np.sqrt(np.mean(x[int(i * ad):int((i + 1) * ad)] ** 2)) if int(i * ad) < len(x) else 0 for i in range(n)]); e = np.clip(e / (np.percentile(e, 92) + 1e-6), 0, 1)
             d = A.setdefault(r["k"], [[0, 0]] * zc["kare"]); b = round(r["bas"] * B.fps)
-            for i, v in enumerate(harften_agiz(r["harf"], int(r["harf"][-1][2] * B.fps) + 5, B.fps)):
+            for i, v in enumerate(harften_agiz(r["harf"], n, B.fps, e)):
                 if 0 <= b + i < len(d): d[b + i] = v
             continue
         x, sr = wav_oku(B.kok / r["dosya"]); ad = sr / B.fps; n = int(len(x) / ad) + 1; e = np.array([np.sqrt(np.mean(x[int(i * ad):int((i + 1) * ad)] ** 2) + 1e-12) if int(i * ad) < len(x) else 0 for i in range(n)]); e = np.clip(e / (np.percentile(e, 92) + 1e-6), 0, 1); top = np.cumsum(e) / (e.sum() + 1e-6); m = [h for h in r["metin"].lower().replace("i̇", "i") if h.isalpha()] or ["a"]
@@ -204,6 +209,29 @@ def muzik(ad, n, s=1):
     return x[:n]
 
 
+def telsiz_sesi(x):  # dar bant, hafif bozulma ve cızırtı
+    y = np.tanh(suz(x, 420, 2700) * 5) * .32; return (y + suz(_g(len(x), 9), 900, 4200) * .012).astype(np.float32)
+
+
+def adim_anlari(k, kart, sure, toh=0):  # motor/hareket.js adimPlani + konumX ile aynı hesap: tabanın yere bastığı anlar
+    x, x2 = float(k.get("x", 0)), float(k["x2"]); o = kart.get("boy", 178) / 178; yol = abs(x2 - x) / o; b = float(k.get("bas", 0)); s = float(k.get("son", sure)); T = max(.01, s - b)
+    if abs(x2 - x) < 12: return []
+    v = yol / max(.1, s - b); h = kart.get("tur") == "hasta"; kos = v > 210; ileri = (1 if x2 > x else -1) * k.get("yon", 1); yum = bool(k.get("yumusak")); kalk = yum or b > 0; dur = yum or s < sure - .02
+    A = min(.55 / T, .4) if b > 0 else 0; C = min(.6 / T, .4) if s < sure - .02 else 0; w = 1 / (1 - A / 2 - C / 2)
+    if ileri < 0: kalk, dur = dur, kalk
+    sik = lambda a, lo, hi: max(lo, min(hi, a)); a = sik(.4 * v, 84, 124) if kos else sik(24 + .2 * v, 24, 46) if h else sik(33 + .27 * v, 27, 70) * (.72 if ileri < 0 else 1); kay = 0
+    if kalk and dur: a = yol / max(1, int(np.ceil(yol / a - .1)))
+    elif dur: kay = np.ceil(yol / a + 3) * a - yol
+    elif not kalk: kay = (3 + (toh % 7) / 3.5) * a
+    son = yol + kay if dur else 1e9; L = []; once = None
+    for n in range(int(min(sure, s + .1) * 200)):
+        t = n / 200; u = sik((t - b) / T, 0, 1); q = u * u * (3 - 2 * u) if yum else w * u * u / (2 * A) if u < A else 1 - w * (1 - u) ** 2 / (2 * C) if C and u > 1 - C else w * (u - A / 2); S = kay + (q if ileri > 0 else 1 - q) * yol
+        i = int(S // a) if kos else 10 ** 6 if dur and S >= son - .05 * a else int(np.floor(S / a + .5))
+        if once is not None and i != once: L.append((round(t, 3), kos))
+        once = i
+    return L
+
+
 def miks(B, z, cik):
     N = round(z["toplam"] * SR); ses, fx, or_, mz = (np.zeros(N + SR, np.float32) for _ in range(4)); C = {c["id"]: (s, c) for s, c in B.cekimler()}; on = {}; sah = []
     def koy(h, x, t, g=1.):
@@ -215,7 +243,10 @@ def miks(B, z, cik):
         s, c = C[q["id"]]
         if not sah or sah[-1][0] is not s: sah.append([s, q["bas"], 0])
         sah[-1][2] = q["bas"] + q["sure"]
-        for r in q["replikler"]: x, sr = wav_oku(B.kok / r["dosya"]); koy(ses, x, q["bas"] + r["bas"], 1.0)
+        for n, r in enumerate(q["replikler"]):
+            x, sr = wav_oku(B.kok / r["dosya"])
+            if c["replikler"][n].get("filtre") == "telsiz": x = telsiz_sesi(x)
+            koy(ses, x, q["bas"] + r["bas"], 1.0)
         for e in c.get("sesler", []):
             a = e["ad"]
             if "." in a:
@@ -225,10 +256,7 @@ def miks(B, z, cik):
         if B.motoru(c) == "yerel" and c.get("olcek", "orta") not in ("yakin", "cok_yakin"):
             for k in c.get("karakterler", []): # yürüyüşle eş zamanlı ayak sesi
                 if k.get("x2") is None: continue
-                b, e = float(k.get("bas", 0)), float(k.get("son", q["sure"])); v = abs(k["x2"] - k.get("x", 0)) / max(.01, e - b)
-                if v < 12: continue
-                ar = (113 * (1.5 if v > 210 else .55 if B.kart(k["k"])["cizim"].get("tur") == "hasta" else .66)) / v; on.setdefault("adim", efekt("adim")); t = b + ar / 2
-                while t < min(e, q["sure"]): koy(fx, on["adim"], q["bas"] + t, .3); t += ar
+                for an, kos in adim_anlari(k, B.kart(k["k"])["cizim"], q["sure"], tohum(k["k"])): koy(fx, on.setdefault("adim", efekt("adim")), q["bas"] + an, .42 if kos else .26)
     for i, (s, a, b) in enumerate(sah):
         for j, o in enumerate(s.get("ortam", ["ic"] if B.dizi["mekanlar"][s["mekan"]]["tip"] in ("ev", "depo") else ["ruzgar"])):
             n = int((b - a + .8) * SR); x = ortam(o, n, i * 7 + j + 1); f = int(.4 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f); koy(or_, x, a - .4, .5)

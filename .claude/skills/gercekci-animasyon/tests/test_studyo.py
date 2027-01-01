@@ -65,6 +65,8 @@ class Dogrulama(Temel):
     def test_hareket_ayak_kaymaz_eklem_sicramaz(self):
         o = json.loads(subprocess.run(["node", str(KOK / "tests" / "hareket_olc.mjs"), "--json"], capture_output=True, text=True, check=True).stdout)
         for ad, v in o.items(): self.assertLess(v["kayma"], 1.5, ad); self.assertLess(v["bilek"], 10, ad); self.assertLess(v["kalca"], 3, ad); self.assertLess(v["acik"], .1, ad)
+        for ad, k in dict(yurume=dict(x=0, x2=330), kalk_dur=dict(x=0, x2=260, bas=.8, son=3.4), yumusak=dict(x=0, x2=260, yumusak=True)).items():  # ayak sesi görüntüdeki basışla aynı anda
+            js = [float(t) for t in o[ad]["inis"].split()]; py = [t for t, _ in ses.adim_anlari(k, {"boy": 178}, 4, 12)]; self.assertGreater(len(js), 3); self.assertTrue(all(min(abs(a - b) for b in py) < .04 for a in js), (ad, js, py))
 
     def test_harf_zamanli_dudak(self):
         h = ses.harf_zamani({"characters": list("[öfke] Ama!"), "character_start_times_seconds": [i * .1 for i in range(11)], "character_end_times_seconds": [(i + 1) * .1 for i in range(11)]})

@@ -1,0 +1,40 @@
+{
+ "asama": "ses",
+ "is_sayisi": 7,
+ "karakter": 214,
+ "usd": 0.0,
+ "isler": [
+  [
+   "1b_0",
+   "00576324d854cc58"
+  ],
+  [
+   "1c_0",
+   "cd24ecd58e1e9523"
+  ],
+  [
+   "1d_0",
+   "1318e60d56c767ad"
+  ],
+  [
+   "1f_0",
+   "9bf6f2d95b2bf9b1"
+  ],
+  [
+   "1g_0",
+   "84e917170bfa59fb"
+  ],
+  [
+   "1h_0",
+   "0638cc93fb018c4e"
+  ],
+  [
+   "1j_0",
+   "0174659f3405547f"
+  ]
+ ],
+ "not_": "ElevenLabs kredisi (yaklaşık 1 karakter = 1 kredi); abonelik kotasından düşer, dolar bütçesine sayılmaz",
+ "butce_usd": 0,
+ "harcanan_usd": 0,
+ "kod": "1695A4"
+}

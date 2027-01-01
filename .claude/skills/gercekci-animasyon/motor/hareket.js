@@ -15,7 +15,7 @@ function adimPlani(k) { // çekim boyunca sabit: adım boyu, kalkış/duruş bil
   if (k._plan !== undefined) return k._plan; if (k.x2 == null || Math.abs(k.x2 - k.x) < 12) return k._plan = null;
   const o = (k.kart.boy || 178) / 178, yol = Math.abs(k.x2 - k.x) / o, b = k.bas ?? 0, s = k.son ?? D.is.sure, v = yol / Math.max(.1, s - b), h = k.kart.tur === 'hasta', kos = v > 210, ileri = Math.sign(k.x2 - k.x) * (k.yon || 1);
   let kalk = !!k.yumusak || b > 0, dur = !!k.yumusak || s < D.is.sure - .02; if (ileri < 0) [kalk, dur] = [dur, kalk];
-  let a = kos ? clamp(.4 * v, 84, 124) : h ? clamp(24 + .2 * v, 24, 46) : clamp(33 + .27 * v, 27, 70) * (ileri < 0 ? .72 : 1), kay = 0; if (kalk && dur) a = yol / Math.max(1, Math.round(yol / a)); else if (dur) kay = Math.ceil(yol / a + 3) * a - yol; else if (!kalk) kay = (3 + (k.tohum % 7) / 3.5) * a;
+  let a = kos ? clamp(.4 * v, 84, 124) : h ? clamp(24 + .2 * v, 24, 46) : clamp(33 + .27 * v, 27, 70) * (ileri < 0 ? .72 : 1), kay = 0; if (kalk && dur) a = yol / Math.max(1, Math.ceil(yol / a - .1)); else if (dur) kay = Math.ceil(yol / a + 3) * a - yol; else if (!kalk) kay = (3 + (k.tohum % 7) / 3.5) * a;
   return k._plan = { a, kay, yol, v, kos, h, ileri, kalk, dur, o, son: dur ? yol + kay : 1e9, par: k.tohum % 2 };
 }
 const ilerleme = (k, P, t) => { const d = Math.abs(konumX(k, t) - k.x) / P.o; return P.kay + (P.ileri > 0 ? d : P.yol - d); };
