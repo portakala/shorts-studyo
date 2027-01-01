@@ -62,6 +62,10 @@ class Temel(unittest.TestCase):
 
 
 class Dogrulama(Temel):
+    def test_hareket_ayak_kaymaz_eklem_sicramaz(self):
+        o = json.loads(subprocess.run(["node", str(KOK / "tests" / "hareket_olc.mjs"), "--json"], capture_output=True, text=True, check=True).stdout)
+        for ad, v in o.items(): self.assertLess(v["kayma"], 1.5, ad); self.assertLess(v["bilek"], 10, ad); self.assertLess(v["kalca"], 3, ad); self.assertLess(v["acik"], .1, ad)
+
     def test_harf_zamanli_dudak(self):
         h = ses.harf_zamani({"characters": list("[öfke] Ama!"), "character_start_times_seconds": [i * .1 for i in range(11)], "character_end_times_seconds": [(i + 1) * .1 for i in range(11)]})
         self.assertEqual([x[0] for x in h], ["a", "m", "a"]); self.assertEqual(h[0][1], .7)

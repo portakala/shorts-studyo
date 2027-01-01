@@ -27,7 +27,7 @@ SAC.kut = { b: SAC.uzun.b.map(([x, y, q]) => y > 4 ? [x, lerp(4, 9, (y - 4) / 9)
 SAC.cocuk = { b: SAC.uzun.b.map(([x, y, q]) => [x, y > 4 ? 6 + y * .35 : y, q]), g: SAC.uzun.g.map(([a, b, e]) => [a, b, [e[0], e[1] > 4 ? 9.4 : e[1]]]), t: [[[2, -15], [-5.4, -12], [-6, -4.2], 2.2], [[2, -15], [-3.4, -11], [-3.8, -5], 2.2], [[2, -15], [8.6, -12], [8, -4.8], 2], [[2, -15], [-.6, -11], [-1, -4.9], 2.3], [[2, -15], [5.6, -11.6], [5.6, -5], 2.3], [[2, -15], [2.4, -11], [2.4, -5.1], 2.4]] };
 
 function sacArka(K, k, boyun, p, d) {
-  const s = k.sac, sal = Math.sin(d.t * 1.6 + d.tohum) * 1.2 - (d.hiz || 0) * .05, x = boyun[0], y = boyun[1] - 15, c = K.c, ad = 'arka' + d.tohum;
+  const s = k.sac, sal = Math.sin(d.t * 1.6 + d.tohum) * 1.1 + (d.poz.salin || 0) * 1.5, x = boyun[0], y = boyun[1] - 15, c = K.c, ad = 'arka' + d.tohum;
   const kutle = (b, g, n) => { K.sekil(b, koyu(s, .42), .6); c.save(); K.yol(b); c.clip(); teller(K, g, n, koyu(s, .14), ad, { j: .9, uc: 1.4 }); c.restore(); teller(K, g, 14, s, ad + 'u', { j: 1.7, uc: 1.3, w: .6 }); };
   if (k.sacTipi === 'uzun') kutle([[x - 10, y - 10], [x + 7, y - 8], [x + 8, y + 10], [x + 6 + sal, y + 23], [x - 4 + sal, y + 30], [x - 13 + sal * 1.5, y + 26], [x - 12, y + 4]], [[[x - 9, y - 9], [x - 13, y + 8], [x - 12 + sal * 1.5, y + 27]], [[x - 4, y - 10], [x - 6, y + 10], [x - 4 + sal, y + 30]], [[x + 5, y - 8], [x + 7, y + 8], [x + 5 + sal, y + 23]]], 130);
   if (k.sacTipi === 'kut') { const b = k.yas < 13 ? 1.5 : 1.06; kutle([[x - 11 * b, y - 8], [x + 8 * b, y - 8], [x + 8 * b, y + 8 * b], [x - 2, y + 10.5 * b], [x - 11.5 * b + sal * .5, y + 10 * b]], [[[x - 10 * b, y - 8], [x - 12 * b, y], [x - 11 * b, y + 10 * b]], [[x + 7 * b, y - 8], [x + 8 * b, y], [x + 7 * b, y + 8 * b]]], 110); }

@@ -51,7 +51,7 @@ dizim/
 | acil, kapan | karadan açılma/karaya kapanma süresi |
 
 ## Çekimdeki karakter
-`{k, x, x2, bas, son, yon, poz, poz2, an, ifade, ifade2, elde, arka, omuz, derinlik, bakX, bakY}`
+`{k, x, x2, bas, son, yon, poz, poz2, an, ifade, ifade2, elde, arka, omuz, derinlik, bakX, bakY, gecis, jest}`
 - x santimetre, sahne ortası 0; iki kişilik konuşmada ±45 iyi başlar. `x2` verilirse yürür; saniyede 210 cm'den hızlıysa koşar.
 - yon: 1 sağa, -1 sola bakar. Konuşanlar birbirine baksın: soldaki 1, sağdaki -1.
 - poz: `dur rahat kavusuk isaret nisan tetikte el_goster anlat comel otur cokmus korun savur hasta uzan bak_yukari`; `poz2` ve `ifade2`, `an` saniyesinde devreye girer.

@@ -21,7 +21,7 @@ function dokular() {
   return { leke: yap('leke', [[4, .34], [9, .26], [21, .2], [52, .2]], cift(2.3)), akinti: yap('akinti', [[14, .4], [34, .35], [80, .25]], cift(1.5), 1, .09), lif: yap('lif', [[64, .5], [128, .5]], cift(1.05)) };
 }
 const dokula = (c, t, olcek, a) => { const p = c.createPattern(t, 'repeat'); p.setTransform(new DOMMatrix().scale(olcek, olcek)); c.globalAlpha = a; c.fillStyle = p; }; // dünya biriminde desen
-const konumX = (k, t) => { if (k.x2 == null) return k.x; const b = k.bas ?? 0, s = k.son ?? D.is.sure, u = clamp((t - b) / Math.max(.01, s - b)); return lerp(k.x, k.x2, k.yumusak ? yumusak(u) : u); };
+// konumX, pozHesap: hareket.js
 const hizi = (k, t) => (konumX(k, t + .02) - konumX(k, t - .02)) / .04;
 const derin = k => { const z = k.derinlik || 0; return { s: 1 / (1 + z * .16), y: -z * 13 }; };
 const basYer = k => { // pozdan gerçek baş konumu (kadraj için)
@@ -64,17 +64,6 @@ function katmanKur() {
     let son = q; if (bul > .6) { son = tuval(q.width, q.height); const b = son.getContext('2d'); b.filter = `blur(${bul * s / sm}px)`; b.drawImage(q, 0, 0); }
     Object.assign(L, { q: son, x0, y0, s });
   }
-}
-function pozHesap(k, t) {
-  const hz = hizi(k, t), kos = Math.abs(hz) > 210, yurur = Math.abs(hz) > 12, h = k.kart.tur === 'hasta', al = ad => { const z = POZLAR[ad]; if (!z) throw new Error('Bilinmeyen poz: ' + ad); return z; };
-  let p = al(k.poz || (h ? 'hasta' : 'dur')); if (k.poz2) p = karistir(p, al(k.poz2), yumusak((t - (k.an ?? D.is.sure * .5)) / (k.gecis || .45)));
-  if (yurur) { // mesafe tabanlı adım: ayak kaymaz
-    const A = kos ? 40 : h ? 15 : 25, L = 4 * 88 * Math.sin(A * D2R) * ((k.kart.boy || 178) / 178) * (kos ? 1.5 : 1), f = (konumX(k, t) - k.x) * (k.yon || 1) / L * TAU + (k.tohum % 6), b = q => [A * Math.sin(q) + (kos ? 10 : 2), (kos ? 22 : 5) + (kos ? 74 : h ? 18 : 46) * Math.pow(Math.max(0, Math.cos(q)), 1.4)];
-    const kn = kos ? 46 : 20, ser = ['nisan', 'tetikte', 'hasta', 'uzan', 'isaret'].includes(k.poz2 && t > (k.an ?? 1e9) ? k.poz2 : k.poz);
-    p = { ...p, g: p.g * .6 + (kos ? 15 : h ? 9 : 4), bY: b(f), bU: b(f + Math.PI) }; if (!ser) { p.kY = [-Math.sin(f) * kn, kos ? 78 : 16]; p.kU = [Math.sin(f) * kn, kos ? 82 : 20]; } else if (h) { p.kY = [p.kY[0] + Math.sin(f) * 7, p.kY[1]]; p.b += Math.sin(f * .5) * 8; }
-    p.zip = kos ? -Math.abs(Math.sin(f)) * 7 : 0;
-  } else { const s = k.tohum; p = { ...p, g: p.g + gurultu(t * .5, s) * (h ? 4 : 1.1), b: p.b + gurultu(t * .6, s + 9) * (h ? 7 : 2), kY: [p.kY[0] + gurultu(t * .55, s + 2) * 2.4, p.kY[1] + gurultu(t * .6, s + 3) * 3], kU: [p.kU[0] + gurultu(t * .5, s + 4) * 2.4, p.kU[1] + gurultu(t * .7, s + 5) * 3] }; }
-  return { p, hz };
 }
 function ifadeHesap(k, t) { const al = a => { const z = IFADELER[a]; if (!z) throw new Error('Bilinmeyen ifade: ' + a); return { ac: 0, ...z }; }; let f = al(k.ifade || 'notr'); if (k.ifade2) f = karistir(f, al(k.ifade2), yumusak((t - (k.an ?? D.is.sure * .5)) / .3)); return f; }
 const sicrama = (t, s) => { const f = i => gurultu(i * 3.7 + .5, s), u = t * .8 + s, i = Math.floor(u); return lerp(f(i), f(i + 1), yumusak((u - i) / .07)); }; // göz: bekler, sonra hızla atlar

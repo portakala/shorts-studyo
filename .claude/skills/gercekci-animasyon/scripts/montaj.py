@@ -33,7 +33,7 @@ def ciz(isler, isci=None):
         if r.returncode: raise Hata("çizim hatası (yukarıdaki iletiye bak)")
 
 
-def motor_surum(): return ozet(*[(KOK / "motor" / f).read_text(encoding="utf-8") for f in ("temel.js", "karakter.js", "yuz.js", "mekan.js", "sahne.js")])[:8]
+def motor_surum(): return ozet(*[(KOK / "motor" / f).read_text(encoding="utf-8") for f in ("temel.js", "karakter.js", "yuz.js", "hareket.js", "mekan.js", "sahne.js")])[:8]
 
 
 def uygula_gecis(B):  # karart geçişi: önceki çekimin sonu, sonrakinin başı karar

@@ -2,14 +2,14 @@
 'use strict';
 const POZLAR = { // açı: + ileri. kY/kU yakın/uzak kol [omuz, dirsek], bY/bU bacak [kalça, diz]
   dur: { g: 1, b: 0, kY: [-5, 14], kU: [7, 16], bY: [-5, 3], bU: [7, 5] },
-  rahat: { g: -2, b: 2, kY: [-10, 24], kU: [12, 28], bY: [-8, 3], bU: [12, 14] },
+  rahat: { g: -1, b: 2, kY: [-8, 20], kU: [4, 22], bY: [-8, 3], bU: [12, 14] },
   kavusuk: { g: -3, b: 3, kY: [-20, 116], kU: [14, -112], bY: [-6, 3], bU: [9, 6] },
   isaret: { g: 5, b: 0, kY: [-8, 18], kU: [84, 6], bY: [-9, 3], bU: [14, 12] },
   nisan: { g: 6, b: 4, kY: [58, 52], kU: [80, 16], bY: [-20, 8], bU: [24, 24] },
   tetikte: { g: 9, b: -3, kY: [6, 84], kU: [20, 92], bY: [-17, 16], bU: [24, 32] },
   el_goster: { g: -4, b: 0, kY: [48, 92], kU: [66, 76], bY: [-7, 3], bU: [9, 6] },
   anlat: { g: 2, b: 0, kY: [4, 62], kU: [12, 104], bY: [-6, 3], bU: [8, 6] },
-  comel: { g: 24, b: -14, kY: [44, 36], kU: [58, 24], bY: [28, 128], bU: [88, 104] },
+  comel: { g: 22, b: -12, kY: [16, 46], kU: [30, 36], bY: [28, 128], bU: [88, 104] },
   otur: { g: 8, b: 0, kY: [26, 52], kU: [34, 50], bY: [82, 84], bU: [90, 88] },
   cokmus: { g: 26, b: 22, kY: [32, 62], kU: [40, 58], bY: [82, 84], bU: [90, 80] },
   korun: { g: -12, b: 8, kY: [88, 86], kU: [98, 74], bY: [-18, 20], bU: [18, 28] },
@@ -32,19 +32,20 @@ function karakterCiz(K, d) {
   const c = K.c, k = { ...VARSAYILAN, ...d.kart }, kadin = k.cinsiyet === 'k', cocuk = k.yas < 13, olcek = k.boy / 178, p = d.poz, t = d.t, hasta = k.tur === 'hasta';
   const ten = hasta ? karis(k.ten, '#7d8a70', .62) : k.ten, tG = koyu(ten, .34);
   const isk = {}; c.save(); c.scale(d.yon * olcek, olcek); K.S *= olcek;
-  const nefes = Math.sin(t * (hasta ? 1.1 : 1.9) + d.tohum) * .5;
-  const kalcaG = kadin ? 8 : 8.5, omuzG = (kadin ? 15.5 : 19.5) * (k.yapi === 'iri' ? 1.16 : k.yapi === 'ince' ? .9 : 1), UB = 45, AB = 43, UK = 29, AK = 26;
+  const nefes = Math.sin(t * (p.nefes || (hasta ? 1.1 : 1.9)) + d.tohum) * .6;
+  const kalcaG = kadin ? 8 : 8.5, omuzG = (kadin ? 15.5 : 19.5) * (k.yapi === 'iri' ? 1.16 : k.yapi === 'ince' ? .9 : 1), UK = 29, AK = 26;
   const uc = (o, a, l) => [o[0] + Math.sin(a * D2R) * l, o[1] + Math.cos(a * D2R) * l];
-  const bacak = (kx, [h, z]) => { const a = [kx, 0], b = uc(a, h, UB), e = uc(b, h - z, AB); return [a, b, e, h - z]; };
-  let bY = bacak(-kalcaG * .45, p.bY), bU = bacak(kalcaG * .55, p.bU);
-  const dip = Math.max(bY[2][1], bU[2][1]) + 6, kokY = -dip + (d.ziplama || 0); // en alçak ayak hep yerde
-  c.translate(0, kokY);
+  const bur = p.bur || 0, bacak = (kx, T) => { // ters kinematik: kalça + bilek hedefi -> diz
+    const a = [kx - bur * .45, 0], dx = T.x - a[0], dy = p.ik.H - T.y, L = clamp(Math.hypot(dx, dy), 12, UB + AB - .15), y = Math.atan2(dx, dy), u = y + Math.acos(clamp((UB * UB + L * L - AB * AB) / (2 * UB * L), -1, 1)), b = [a[0] + Math.sin(u) * UB, Math.cos(u) * UB], e = [a[0] + Math.sin(y) * L, Math.cos(y) * L]; return [a, b, e, Math.atan2(e[0] - b[0], e[1] - b[1]) / D2R, T.a]; };
+  const kx0 = kalcaX(k), bY = bacak(kx0[0], p.ik.T[0]), bU = bacak(kx0[1], p.ik.T[1]), kokY = -p.ik.H, kokX = p.ik.sx;
+  c.translate(kokX, kokY);
   const g = p.g * D2R, GB = 53 + nefes * .4, dn = (x, y) => [x * Math.cos(g) - y * Math.sin(g), x * Math.sin(g) + y * Math.cos(g)];
-  const boyun = dn(1.5, -GB), omY = dn(-omuzG * .62, -GB + 7), omU = dn(omuzG * .7, -GB + 6.5);
+  const boyun = dn(1.5, -GB), omY = dn(-omuzG * .62 - bur * .9, -GB + 7 - nefes * .9), omU = dn(omuzG * .7 + bur * .9, -GB + 6.5 - nefes * .9);
   const kol = (o, [a, z]) => { const s = a + p.g * .25; const e = uc(o, s, UK), el = uc(e, s + z, AK); return [o, e, el, s + z]; };
   const kY = kol(omY, p.kY), kU = kol(omU, p.kU);
   const ust = k.ustRenk, uG = koyu(ust, .36), alt = k.altRenk, aG = koyu(alt, .36), kollu = k.ust !== 'yelek' && k.ust !== 'tisort';
-  const ayak = (b, uzak) => { const [, , e, a] = b; c.save(); c.translate(e[0], e[1]); c.rotate(clamp(-a * .55, -40, 32) * D2R); const r = uzak ? koyu(k.ayakRenk, .3) : k.ayakRenk; K.sekil([[-4.6, -7], [4, -7], [5, -1], [12, 1.5], [14, 5], [13, 6.4, 1], [-5.5, 6.4, 1], [-6, 0]], r, .9); K.cizgi([[-5, 4.4], [13.4, 4.4]], .5); c.restore(); };
+  const ayak = (b, uzak) => { const [, , e, , th] = b; c.save(); c.translate(e[0], e[1]); c.rotate(th * D2R); const r = uzak ? koyu(k.ayakRenk, .3) : k.ayakRenk, bk = -Math.max(0, th) * .92 * D2R, n = (x, y, q) => { if (x > PARMAK) { const X = x - PARMAK, Y = y - TABAN; x = PARMAK + X * Math.cos(bk) - Y * Math.sin(bk); y = TABAN + X * Math.sin(bk) + Y * Math.cos(bk); } return q ? [x, y, q] : [x, y]; }; // parmak kökünden bükülen ayakkabı
+    K.sekil([[-4.6, -7], [4, -7], [5.4, -1.4], n(11, 1.2), n(14, 4.4), n(13.4, 6.4, 1), [PARMAK, 6.4], [-5.5, 6.4, 1], [-6.2, 0]], r, .9); K.cizgi([[-5.6, 4.5], [3, 4.5], [PARMAK, 4.5], n(13.8, 4.5)], .5); c.restore(); };
   const bac = (b, uzak) => { const r = uzak ? koyu(alt, .3) : alt, gg = uzak ? koyu(alt, .5) : aG; ayak(b, uzak); K.uzuv(b[1], b[2], 6.6, 5.2, r, gg); K.uzuv(b[0], b[1], kadin ? 9.2 : 9, 6.8, r, gg); for (const q of [-4, 1.5, 6]) K.kivrim([[b[1][0] - 5, b[1][1] + q - 1], [b[1][0], b[1][1] + q + 1.4], [b[1][0] + 5.4, b[1][1] + q - .6]], 2.2, .5); for (const q of [.8, .9]) { const z = [lerp(b[1][0], b[2][0], q), lerp(b[1][1], b[2][1], q)]; K.kivrim([[z[0] - 4.6, z[1]], [z[0], z[1] + 1.4], [z[0] + 4.4, z[1] - .6]], 1.8, .45); } K.kivrim([[b[0][0] + 1, b[0][1] + 6], [b[0][0] + 5, b[0][1] + 11]], 2.4, .4); };
   const el = (ko, uzak) => { const [, , e, a] = ko; c.save(); c.translate(e[0], e[1]); c.rotate(-a * D2R); const r = uzak ? koyu(ten, .2) : ten, tut = d.elde && uzak !== !!d.eldeYakin; if (tut) eldeCiz(K, d.elde, t);
     K.uzuv([0, -4], [0, 2], 2.7, 3, r, 1, .4); K.sekil([[-3.3, -1.5], [3, -1.5], [3.7, 2.4], [3.3, 5.2], [-3.2, 5]], r, .5);
@@ -82,7 +83,7 @@ function karakterCiz(K, d) {
   if (hasta) { const r = tohumlu(d.tohum + 'h'); for (let i = 0; i < 5; i++) { const x = lerp(-gw + 4, gw - 5, r()), y = lerp(-GB + 12, -6, r()); K.sekil([[x, y, 1], [x + 3, y + 2], [x + 1, y + 6, 1], [x - 2, y + 3]], i % 2 ? '#3a1512' : tG, .4); } }
   if (d.arka && aks.includes('sirt_cantasi')) { const r = k.cantaRenk || '#5b4a34'; K.sekil([[-13, -47], [13, -47], [15, -12], [12, -4], [-12, -4], [-15, -12]], r, 1, cc => { cc.fillStyle = koyu(r, .35); cc.fillRect(-18, -50, 13, 50); }); K.sekil([[-9, -24], [9, -24], [9, -8], [-9, -8]], acik(r, .07), .7); }
   else if (aks.includes('sirt_cantasi')) K.uzuv([-gw * .5, -GB + 3], [-gw * .58, -16], 1.7, 1.5, k.cantaRenk || '#5b4a34', null, .7);
-  if (aks.includes('atki')) { const r = k.atkiRenk || '#8a2f26', s = Math.sin(t * 1.7 + d.tohum) * 2; K.sekil([[-8.5, -GB - 5], [9, -GB - 5], [10.5, -GB + 2], [3, -GB + 6], [-9, -GB + 3]], r, .9, () => { K.leke(-10, -GB, 9, 11, '#07060c', .7); K.leke(2, -GB - 6, 11, 5, '#07060c', .7); K.leke(5, -GB + .5, 5, 2.6, '#ffe9cf', .18); }); for (const q of [[[-8, -GB - 2], [0, -GB + 1], [9, -GB - 2]], [[-8, -GB + 1], [1, -GB + 4], [9.6, -GB + .5]], [[-7, -GB - 4], [2, -GB - 2], [8, -GB - 4]]]) K.kivrim(q, 1.5, .6); K.sekil([[2, -GB + 3, 1], [7.4, -GB + 2, 1], [8.6 + s * .4, -GB + 17], [8 + s, -GB + 27, 1], [2.2 + s, -GB + 26.4, 1], [2.4 + s * .4, -GB + 16]], r, .8); for (const x of [3.6, 5.2, 6.8]) K.kivrim([[x - .2, -GB + 4], [x + .4 + s * .4, -GB + 16], [x + s, -GB + 25]], .8, .6); for (let i = 0; i < 9; i++) K.cizgi([[2.4 + s + i * .68, -GB + 26.2], [2.3 + s * 1.15 + i * .7, -GB + 28.6]], .6, koyu(r, .2)); }
+  if (aks.includes('atki')) { const r = k.atkiRenk || '#8a2f26', s = Math.sin(t * 1.7 + d.tohum) * 1.4 + (p.salin || 0) * 1.3; K.sekil([[-8.5, -GB - 5], [9, -GB - 5], [10.5, -GB + 2], [3, -GB + 6], [-9, -GB + 3]], r, .9, () => { K.leke(-10, -GB, 9, 11, '#07060c', .7); K.leke(2, -GB - 6, 11, 5, '#07060c', .7); K.leke(5, -GB + .5, 5, 2.6, '#ffe9cf', .18); }); for (const q of [[[-8, -GB - 2], [0, -GB + 1], [9, -GB - 2]], [[-8, -GB + 1], [1, -GB + 4], [9.6, -GB + .5]], [[-7, -GB - 4], [2, -GB - 2], [8, -GB - 4]]]) K.kivrim(q, 1.5, .6); K.sekil([[2, -GB + 3, 1], [7.4, -GB + 2, 1], [8.6 + s * .4, -GB + 17], [8 + s, -GB + 27, 1], [2.2 + s, -GB + 26.4, 1], [2.4 + s * .4, -GB + 16]], r, .8); for (const x of [3.6, 5.2, 6.8]) K.kivrim([[x - .2, -GB + 4], [x + .4 + s * .4, -GB + 16], [x + s, -GB + 25]], .8, .6); for (let i = 0; i < 9; i++) K.cizgi([[2.4 + s + i * .68, -GB + 26.2], [2.3 + s * 1.15 + i * .7, -GB + 28.6]], .6, koyu(r, .2)); }
   c.restore();
   // boyun + baş
   const bas = [boyun[0] + Math.sin((p.g * .5 + p.b * .6) * D2R) * 13 + 1, boyun[1] - 13];
@@ -93,7 +94,7 @@ function karakterCiz(K, d) {
   kolc(kY, false);
   isk.bas = [bas[0], bas[1]]; isk.elU = kU[2]; isk.elUa = kU[3];
   K.S /= olcek; c.restore();
-  const dd = q => [q[0] * olcek * d.yon, (q[1] + kokY) * olcek]; return { bas: dd(isk.bas), el: dd(isk.elU), elA: isk.elUa };
+  const dd = q => [(q[0] + kokX) * olcek * d.yon, (q[1] + kokY) * olcek]; return { bas: dd(isk.bas), el: dd(isk.elU), elA: isk.elUa };
 }
 
 // baş, saç, sakal, bere: yuz.js

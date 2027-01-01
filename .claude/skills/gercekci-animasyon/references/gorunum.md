@@ -9,6 +9,13 @@ Motor fotoğraf değil, hareketli dijital resim üretir. Gerçeklik duygusu ayr�
 - Işık: karaktere en yakın ışığın rengi ve yönüyle kenar ışığı; pencere ve güneş huzmesi; zeminde temas gölgesi.
 - Film: yakın planda arka plan bulanır; parlak yerler hafif yayılır; gölge soğuk, ışık sıcak; gren ve kenar kararması.
 
+## Hareket
+- Yürürken basan ayak yere kilitlidir: topuk vurur, taban oturur, parmak ucu iter. Adım boyu hızdan hesaplanır; saniyede 210 cm'yi geçen hareket koşudur.
+- `bas` 0'dan büyükse karakter durduğu yerden kalkar, `son` çekim bitmeden gelirse adımını tamamlayıp durur. İkisi yoksa çekime yürürken girer ve yürürken çıkar. Dururken başlayan sahnede `bas: 0.5` yaz.
+- Doğal yürüyüş 90–140 cm/sn, yorgun ya da temkinli 40–70, koşu 250–400. `x`–`x2` farkını süreye göre seç.
+- Dururken ağırlık bir bacaktan ötekine geçer. Konuşurken el ve baş cümlenin vurgusuna uyar (`dur, rahat, anlat`); istemezsen karaktere `"jest": 0`.
+- `poz2` geçişinde baş önce, kol en son gelir ve hafifçe taşıp oturur. Ani irkilme için `gecis: 0.3`, ağır hareket için `0.9`.
+
 ## Kart yazarken
 - `ten`, `sac`, `ustRenk` için doygunluğu düşük renk seç. Parlak renk görüntüyü çizgi filme çevirir.
 - `dudak` (isteğe bağlı renk) ve `cil: true` ek yüz ayrıntısıdır. Kimlik alanıdır; çekimde değişmez.
